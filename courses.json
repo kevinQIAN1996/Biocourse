@@ -270,22 +270,22 @@
     "suitableFor": "适合项目活动、自主探索或分次使用。"
   },
   {
-    "file": "workbuddy/4.1被动运输.html",
-    "title": "被动运输 WorkBuddy 版 1.0",
+    "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
+    "title": "被动运输 GPT · 绿洲仿生膜课堂引导版 v1.1",
     "category": "cell",
     "preview": {
-      "image": "assets/previews/passive--workbuddy.webp",
-      "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
-      "scene": "🧅 植物细胞的质壁分离与复原"
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
     },
     "latest": true,
-    "route": "courses/passive/workbuddy/",
-    "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
-    "difference": "本版侧重：渗透作用实验与预测题；动物细胞吸失水、植物质壁分离与复原。同号版本以方案名称区分，不视为相互替代。",
-    "suitableFor": "适合围绕渗透作用实验与预测题组织观察与讨论。"
+    "route": "courses/passive/oasis-guided-v1-1/",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+    "difference": "四个实验区加入随进度更新的操作提示，并可直接定位到控件。",
+    "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
   },
   {
     "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.0.html",
@@ -304,6 +304,24 @@
     "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
     "difference": "本版侧重：长颈漏斗、U形管与渗透平衡判断；紫洋葱质壁分离、复原及溶质进入追踪。同号版本以方案名称区分，不视为相互替代。",
     "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
+  },
+  {
+    "file": "workbuddy/4.1被动运输.html",
+    "title": "被动运输 WorkBuddy 版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--workbuddy.webp",
+      "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
+      "scene": "🧅 植物细胞的质壁分离与复原"
+    },
+    "latest": false,
+    "route": "courses/passive/workbuddy/",
+    "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+    "difference": "本版侧重：渗透作用实验与预测题；动物细胞吸失水、植物质壁分离与复原。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕渗透作用实验与预测题组织观察与讨论。"
   },
   {
     "file": "workbuddy/4.2主动运输与胞吞胞吐.html",

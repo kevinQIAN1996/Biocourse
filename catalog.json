@@ -1480,73 +1480,50 @@
     "summary": "在水分侦探情境中理解渗透与被动运输。",
     "versions": [
       {
-        "id": "workbuddy",
-        "label": "1.0",
-        "edition": "WorkBuddy 版",
-        "file": "workbuddy/4.1被动运输.html",
-        "published": "2026-10-28",
-        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
-        "summary": "在水分侦探情境中理解渗透与被动运输。",
+        "id": "oasis-guided-v1-1",
+        "label": "1.1",
+        "edition": "GPT · 绿洲仿生膜课堂引导版",
+        "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
+        "published": "2026-12-02",
+        "dateNote": "本站首次公开日期，不等同于课件创作日期。",
+        "summary": "沿着「下一步」完成渗透、紫洋葱、跨膜跑道和曲线实验。",
         "features": [
-          "渗透作用实验与预测题",
-          "动物细胞吸失水、植物质壁分离与复原",
-          "自由扩散、载体和通道介导运输比较"
+          "长颈漏斗、U形管与渗透平衡判断",
+          "紫洋葱质壁分离、复原及溶质进入追踪",
+          "通道与载体对比、浓度差—速率曲线和工程证书"
         ],
-        "approach": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+        "approach": "先预测水流和液面，再调节溶液观察细胞；通过总工质询修正直觉，用补充实验与适用条件解释运输。",
+        "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
         "changes": [
-          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-          "接入平台导航、打开次数、主题评论与版本记录。",
-          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+          "增加四组随状态更新的下一步提示和操作定位。",
+          "原版与 WorkBuddy 版保留独立入口。"
         ],
-        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
-        "route": "courses/passive/workbuddy/",
-        "platformUpdated": "2026-11-04",
-        "bytes": 64043,
-        "contentSha256": "7b210786e25dd3e4294993e341465570ff50388d84bad89b3368e2979f7aa461",
-        "sourceFilename": "4.1被动运输.html",
+        "sourceFilename": "必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
+        "sourceModifiedAt": "2026-12-02T00:00:00+08:00",
+        "sourceSha256": "5b672316592043eea8753a5fe21e80b36ec0ff6189689155819ca28ea7a4c6bb",
+        "contentSha256": "5b672316592043eea8753a5fe21e80b36ec0ff6189689155819ca28ea7a4c6bb",
+        "route": "courses/passive/oasis-guided-v1-1/",
+        "platformUpdated": "2026-12-02",
+        "bytes": 149071,
         "preview": {
-          "image": "assets/previews/passive--workbuddy.webp",
-          "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+          "image": "assets/previews/passive--oasis-v1.webp",
+          "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
           "width": 1280,
           "height": 800,
-          "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
-          "scene": "🧅 植物细胞的质壁分离与复原"
+          "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+          "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
         },
-        "sourceModifiedAt": "2026-11-03T08:48:22.062Z",
-        "sourceSha256": "7b210786e25dd3e4294993e341465570ff50388d84bad89b3368e2979f7aa461",
-        "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
         "releaseHistory": [
           {
-            "date": "2026-10-28",
-            "title": "此版本首次在本站公开 / 归档",
+            "date": "2026-12-02",
+            "title": "课堂引导版上线",
             "changes": [
-              "公开日期不等于原始创作日期。",
-              "渗透作用实验与预测题",
-              "动物细胞吸失水、植物质壁分离与复原",
-              "自由扩散、载体和通道介导运输比较"
-            ]
-          },
-          {
-            "date": null,
-            "title": "既有维护记录（原记录未逐条标注日期）",
-            "changes": [
-              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-              "接入平台导航、打开次数、主题评论与版本记录。",
-              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-            ]
-          },
-          {
-            "date": "2026-11-05",
-            "title": "网站版本说明完善",
-            "changes": [
-              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+              "随实验进度提示下一步，并支持键盘定位操作。"
             ]
           }
         ],
-        "difference": "本版侧重：渗透作用实验与预测题；动物细胞吸失水、植物质壁分离与复原。同号版本以方案名称区分，不视为相互替代。",
-        "suitableFor": "适合围绕渗透作用实验与预测题组织观察与讨论。",
+        "difference": "四个实验区加入随进度更新的操作提示，并可直接定位到控件。",
+        "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。",
         "comparisonScope": "第4章 · 第1节"
       },
       {
@@ -1617,6 +1594,76 @@
         "difference": "本版侧重：长颈漏斗、U形管与渗透平衡判断；紫洋葱质壁分离、复原及溶质进入追踪。同号版本以方案名称区分，不视为相互替代。",
         "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。",
         "comparisonScope": "第4章 · 第1节"
+      },
+      {
+        "id": "workbuddy",
+        "label": "1.0",
+        "edition": "WorkBuddy 版",
+        "file": "workbuddy/4.1被动运输.html",
+        "published": "2026-10-28",
+        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
+        "summary": "在水分侦探情境中理解渗透与被动运输。",
+        "features": [
+          "渗透作用实验与预测题",
+          "动物细胞吸失水、植物质壁分离与复原",
+          "自由扩散、载体和通道介导运输比较"
+        ],
+        "approach": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+        "changes": [
+          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+          "接入平台导航、打开次数、主题评论与版本记录。",
+          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+        ],
+        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
+        "route": "courses/passive/workbuddy/",
+        "platformUpdated": "2026-11-04",
+        "bytes": 64043,
+        "contentSha256": "7b210786e25dd3e4294993e341465570ff50388d84bad89b3368e2979f7aa461",
+        "sourceFilename": "4.1被动运输.html",
+        "preview": {
+          "image": "assets/previews/passive--workbuddy.webp",
+          "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
+          "scene": "🧅 植物细胞的质壁分离与复原"
+        },
+        "sourceModifiedAt": "2026-11-03T08:48:22.062Z",
+        "sourceSha256": "7b210786e25dd3e4294993e341465570ff50388d84bad89b3368e2979f7aa461",
+        "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "渗透作用实验与预测题",
+              "动物细胞吸失水、植物质壁分离与复原",
+              "自由扩散、载体和通道介导运输比较"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+              "接入平台导航、打开次数、主题评论与版本记录。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          }
+        ],
+        "difference": "本版侧重：渗透作用实验与预测题；动物细胞吸失水、植物质壁分离与复原。同号版本以方案名称区分，不视为相互替代。",
+        "suitableFor": "适合围绕渗透作用实验与预测题组织观察与讨论。",
+        "comparisonScope": "第4章 · 第1节"
       }
     ],
     "curriculum": {
@@ -1634,23 +1681,23 @@
       "label": "第4章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/passive--workbuddy.webp",
-      "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
-      "scene": "🧅 植物细胞的质壁分离与复原",
-      "versionId": "workbuddy"
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
     },
     "inquiry": "液面不再上升，为什么浓度未必相等？",
     "activities": [
       "渗透预测",
       "对照质询"
     ],
-    "latestVersionId": "workbuddy",
+    "latestVersionId": "oasis-guided-v1-1",
     "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
     "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
-    "preferredVersionId": "workbuddy"
+    "preferredVersionId": "oasis-guided-v1-1",
+    "recommendationNote": "优先打开 GPT 课堂引导版。旧版可在版本记录中打开。"
   },
   {
     "id": "active",
