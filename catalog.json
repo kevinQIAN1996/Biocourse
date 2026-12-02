@@ -102,7 +102,7 @@
       "层级建模"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -209,7 +209,7 @@
       "物种分拣"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -316,7 +316,7 @@
       "显色实验"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -423,7 +423,7 @@
       "缺素探究"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -530,7 +530,7 @@
       "曲线推演"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -641,7 +641,7 @@
       "脱水缩合"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。",
     "preferredVersionId": "original"
   },
@@ -752,7 +752,7 @@
       "互补配对"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。",
     "preferredVersionId": "original"
   },
@@ -863,7 +863,7 @@
       "膜的流动性"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。",
     "preferredVersionId": "original"
   },
@@ -974,7 +974,7 @@
       "分类比较"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。",
     "preferredVersionId": "original"
   },
@@ -1215,7 +1215,7 @@
       "加工分选"
     ],
     "latestVersionId": "signal-golgi-v1-2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。",
     "preferredVersionId": "signal-golgi-v1-2"
   },
@@ -1468,7 +1468,7 @@
       "核质协作"
     ],
     "latestVersionId": "prometheus-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
     "preferredVersionId": "workbuddy",
     "recommendationNote": "按教师指定，Kimi课堂方案前置；另保留中央金库课堂精讲v2.0与工程版v1.0。"
@@ -1694,7 +1694,7 @@
       "对照质询"
     ],
     "latestVersionId": "oasis-guided-v1-1",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
     "preferredVersionId": "oasis-guided-v1-1",
     "recommendationNote": "优先打开 GPT 课堂引导版。旧版可在版本记录中打开。"
@@ -1703,78 +1703,8 @@
     "id": "active",
     "title": "主动运输与胞吞胞吐",
     "category": "cell",
-    "summary": "以逆流挑战引出供能与载体，观察囊泡运输。",
+    "summary": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。",
     "versions": [
-      {
-        "id": "workbuddy",
-        "label": "2.0",
-        "edition": "WorkBuddy 版",
-        "file": "workbuddy/4.2主动运输与胞吞胞吐.html",
-        "published": "2026-10-28",
-        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
-        "summary": "以逆流挑战引出供能与载体，观察囊泡运输。",
-        "features": [
-          "浓度坡挑战与运输方式对比",
-          "钠钾泵逐步播放",
-          "胞吞胞吐动画和运输分类汇总"
-        ],
-        "approach": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
-        "changes": [
-          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-          "接入平台导航、打开次数、主题评论与版本记录。",
-          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-        ],
-        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
-        "route": "courses/active/workbuddy/",
-        "platformUpdated": "2026-11-04",
-        "bytes": 62432,
-        "contentSha256": "cd2e5b57e28ab6bd2e3803ceb90f5024ccb48016d936704e38b7ad0235f1384b",
-        "sourceFilename": "4.2主动运输与胞吞胞吐.html",
-        "preview": {
-          "image": "assets/previews/active--workbuddy.webp",
-          "thumbnail": "assets/previews/active--workbuddy-640.webp",
-          "width": 1280,
-          "height": 800,
-          "alt": "主动运输与胞吞胞吐 · WorkBuddy 版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
-          "scene": "🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）"
-        },
-        "sourceModifiedAt": "2026-11-03T08:48:22.071Z",
-        "sourceSha256": "cd2e5b57e28ab6bd2e3803ceb90f5024ccb48016d936704e38b7ad0235f1384b",
-        "design": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
-        "releaseHistory": [
-          {
-            "date": "2026-10-28",
-            "title": "此版本首次在本站公开 / 归档",
-            "changes": [
-              "公开日期不等于原始创作日期。",
-              "浓度坡挑战与运输方式对比",
-              "钠钾泵逐步播放",
-              "胞吞胞吐动画和运输分类汇总"
-            ]
-          },
-          {
-            "date": null,
-            "title": "既有维护记录（原记录未逐条标注日期）",
-            "changes": [
-              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-              "接入平台导航、打开次数、主题评论与版本记录。",
-              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-            ]
-          },
-          {
-            "date": "2026-11-05",
-            "title": "网站版本说明完善",
-            "changes": [
-              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
-            ]
-          }
-        ],
-        "difference": "本版侧重：浓度坡挑战与运输方式对比；钠钾泵逐步播放。同号版本以方案名称区分，不视为相互替代。",
-        "suitableFor": "适合围绕浓度坡挑战与运输方式对比组织观察与讨论。",
-        "comparisonScope": "第4章 · 第2节"
-      },
       {
         "id": "counterflow-v2",
         "label": "2.0",
@@ -1914,61 +1844,21 @@
         "difference": "本版侧重：控制载体和供能，比较主动运输条件；胞吞步骤排序和动画观察。同号版本以方案名称区分，不视为相互替代。",
         "suitableFor": "适合围绕控制载体和供能，比较主动运输条件组织观察与讨论。",
         "comparisonScope": "第4章 · 第2节"
-      }
-    ],
-    "curriculum": {
-      "publisher": "人民教育出版社",
-      "book": "必修 1 · 分子与细胞",
-      "chapter": 4,
-      "chapterTitle": "细胞的物质输入和输出",
-      "sections": [
-        {
-          "number": 2,
-          "title": "主动运输与胞吞胞吐"
-        }
-      ],
-      "integrated": false,
-      "label": "第4章 · 第2节"
-    },
-    "preview": {
-      "image": "assets/previews/active--workbuddy.webp",
-      "thumbnail": "assets/previews/active--workbuddy-640.webp",
-      "width": 1280,
-      "height": 800,
-      "alt": "主动运输与胞吞胞吐 · WorkBuddy 版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
-      "scene": "🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
-      "versionId": "workbuddy"
-    },
-    "inquiry": "不直接用ATP，葡萄糖也能逆流进入吗？",
-    "activities": [
-      "协同转运",
-      "囊泡追踪"
-    ],
-    "latestVersionId": "workbuddy",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
-    "design": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
-    "preferredVersionId": "workbuddy"
-  },
-  {
-    "id": "enzyme",
-    "title": "降低活化能的酶",
-    "category": "cell",
-    "summary": "用四管实验与闯关比喻解释活化能降低。",
-    "versions": [
+      },
       {
         "id": "workbuddy",
         "label": "2.0",
         "edition": "WorkBuddy 版",
-        "file": "workbuddy/5.1降低化学反应的活化能.html",
+        "file": "workbuddy/4.2主动运输与胞吞胞吐.html",
         "published": "2026-10-28",
         "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
-        "summary": "用四管实验与闯关比喻解释活化能降低。",
+        "summary": "以逆流挑战引出供能与载体，观察囊泡运输。",
         "features": [
-          "过氧化氢四管实验和检测记录",
-          "无催化、Fe³⁺、酶的能量路径比较",
-          "酶本质的科学史档案与练习"
+          "浓度坡挑战与运输方式对比",
+          "钠钾泵逐步播放",
+          "胞吞胞吐动画和运输分类汇总"
         ],
-        "approach": "先做条件对照，再用能量曲线解释催化，最后讨论酶的本质。",
+        "approach": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
         "changes": [
           "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
           "接入平台导航、打开次数、主题评论与版本记录。",
@@ -1976,31 +1866,31 @@
           "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
         ],
         "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
-        "route": "courses/enzyme/workbuddy/",
+        "route": "courses/active/workbuddy/",
         "platformUpdated": "2026-11-04",
-        "bytes": 60549,
-        "contentSha256": "e057e95cc6797ea73f438229e4a6f395202db6ddf10bd15342280e00db2a1e1c",
-        "sourceFilename": "5.1降低化学反应的活化能.html",
+        "bytes": 62432,
+        "contentSha256": "cd2e5b57e28ab6bd2e3803ceb90f5024ccb48016d936704e38b7ad0235f1384b",
+        "sourceFilename": "4.2主动运输与胞吞胞吐.html",
         "preview": {
-          "image": "assets/previews/enzyme--workbuddy.webp",
-          "thumbnail": "assets/previews/enzyme--workbuddy-640.webp",
+          "image": "assets/previews/active--workbuddy.webp",
+          "thumbnail": "assets/previews/active--workbuddy-640.webp",
           "width": 1280,
           "height": 800,
-          "alt": "降低活化能的酶 · WorkBuddy 版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
-          "scene": "🧪 比较过氧化氢在不同条件下的分解"
+          "alt": "主动运输与胞吞胞吐 · WorkBuddy 版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
+          "scene": "🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）"
         },
-        "sourceModifiedAt": "2026-11-03T08:48:22.079Z",
-        "sourceSha256": "e057e95cc6797ea73f438229e4a6f395202db6ddf10bd15342280e00db2a1e1c",
-        "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
+        "sourceModifiedAt": "2026-11-03T08:48:22.071Z",
+        "sourceSha256": "cd2e5b57e28ab6bd2e3803ceb90f5024ccb48016d936704e38b7ad0235f1384b",
+        "design": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
         "releaseHistory": [
           {
             "date": "2026-10-28",
             "title": "此版本首次在本站公开 / 归档",
             "changes": [
               "公开日期不等于原始创作日期。",
-              "过氧化氢四管实验和检测记录",
-              "无催化、Fe³⁺、酶的能量路径比较",
-              "酶本质的科学史档案与练习"
+              "浓度坡挑战与运输方式对比",
+              "钠钾泵逐步播放",
+              "胞吞胞吐动画和运输分类汇总"
             ]
           },
           {
@@ -2021,10 +1911,50 @@
             ]
           }
         ],
-        "difference": "本版侧重：过氧化氢四管实验和检测记录；无催化、Fe³⁺、酶的能量路径比较。同号版本以方案名称区分，不视为相互替代。",
-        "suitableFor": "适合围绕过氧化氢四管实验和检测记录组织观察与讨论。",
-        "comparisonScope": "第5章 · 第1节"
-      },
+        "difference": "本版侧重：浓度坡挑战与运输方式对比；钠钾泵逐步播放。同号版本以方案名称区分，不视为相互替代。",
+        "suitableFor": "适合围绕浓度坡挑战与运输方式对比组织观察与讨论。",
+        "comparisonScope": "第4章 · 第2节"
+      }
+    ],
+    "curriculum": {
+      "publisher": "人民教育出版社",
+      "book": "必修 1 · 分子与细胞",
+      "chapter": 4,
+      "chapterTitle": "细胞的物质输入和输出",
+      "sections": [
+        {
+          "number": 2,
+          "title": "主动运输与胞吞胞吐"
+        }
+      ],
+      "integrated": false,
+      "label": "第4章 · 第2节"
+    },
+    "preview": {
+      "image": "assets/previews/active--counterflow-v2.webp",
+      "thumbnail": "assets/previews/active--counterflow-v2-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 逆流引擎与囊泡工坊版 v2.0真实课件画面",
+      "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。",
+      "versionId": "counterflow-v2"
+    },
+    "inquiry": "不直接用ATP，葡萄糖也能逆流进入吗？",
+    "activities": [
+      "协同转运",
+      "囊泡追踪"
+    ],
+    "latestVersionId": "workbuddy",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。",
+    "preferredVersionId": "counterflow-v2"
+  },
+  {
+    "id": "enzyme",
+    "title": "降低活化能的酶",
+    "category": "cell",
+    "summary": "通过对照实验与能量路径理解酶的催化作用。",
+    "versions": [
       {
         "id": "original",
         "label": "1.0",
@@ -2095,6 +2025,76 @@
         "difference": "本版侧重：不同条件反应速率比较与活化能路径；酶和底物结合的逐步演示。同号版本以方案名称区分，不视为相互替代。",
         "suitableFor": "适合围绕不同条件反应速率比较与活化能路径组织观察与讨论。",
         "comparisonScope": "第5章 · 第1节"
+      },
+      {
+        "id": "workbuddy",
+        "label": "2.0",
+        "edition": "WorkBuddy 版",
+        "file": "workbuddy/5.1降低化学反应的活化能.html",
+        "published": "2026-10-28",
+        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
+        "summary": "用四管实验与闯关比喻解释活化能降低。",
+        "features": [
+          "过氧化氢四管实验和检测记录",
+          "无催化、Fe³⁺、酶的能量路径比较",
+          "酶本质的科学史档案与练习"
+        ],
+        "approach": "先做条件对照，再用能量曲线解释催化，最后讨论酶的本质。",
+        "changes": [
+          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+          "接入平台导航、打开次数、主题评论与版本记录。",
+          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+        ],
+        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
+        "route": "courses/enzyme/workbuddy/",
+        "platformUpdated": "2026-11-04",
+        "bytes": 60549,
+        "contentSha256": "e057e95cc6797ea73f438229e4a6f395202db6ddf10bd15342280e00db2a1e1c",
+        "sourceFilename": "5.1降低化学反应的活化能.html",
+        "preview": {
+          "image": "assets/previews/enzyme--workbuddy.webp",
+          "thumbnail": "assets/previews/enzyme--workbuddy-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "降低活化能的酶 · WorkBuddy 版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
+          "scene": "🧪 比较过氧化氢在不同条件下的分解"
+        },
+        "sourceModifiedAt": "2026-11-03T08:48:22.079Z",
+        "sourceSha256": "e057e95cc6797ea73f438229e4a6f395202db6ddf10bd15342280e00db2a1e1c",
+        "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "过氧化氢四管实验和检测记录",
+              "无催化、Fe³⁺、酶的能量路径比较",
+              "酶本质的科学史档案与练习"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+              "接入平台导航、打开次数、主题评论与版本记录。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          }
+        ],
+        "difference": "本版侧重：过氧化氢四管实验和检测记录；无催化、Fe³⁺、酶的能量路径比较。同号版本以方案名称区分，不视为相互替代。",
+        "suitableFor": "适合围绕过氧化氢四管实验和检测记录组织观察与讨论。",
+        "comparisonScope": "第5章 · 第1节"
       }
     ],
     "curriculum": {
@@ -2112,13 +2112,13 @@
       "label": "第5章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/enzyme--workbuddy.webp",
-      "thumbnail": "assets/previews/enzyme--workbuddy-640.webp",
+      "image": "assets/previews/enzyme--original.webp",
+      "thumbnail": "assets/previews/enzyme--original-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "降低活化能的酶 · WorkBuddy 版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
-      "scene": "🧪 比较过氧化氢在不同条件下的分解",
-      "versionId": "workbuddy"
+      "alt": "降低活化能的酶 · 原版 v1.0真实课件画面：气泡多，不等于答案完整；先选一组，再说出理由。",
+      "scene": "气泡多，不等于答案完整；先选一组，再说出理由。",
+      "versionId": "original"
     },
     "inquiry": "同样的反应，为什么快慢不同？",
     "activities": [
@@ -2126,16 +2126,87 @@
       "变量探究"
     ],
     "latestVersionId": "workbuddy",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
-    "preferredVersionId": "workbuddy"
+    "preferredVersionId": "original"
   },
   {
     "id": "atp",
     "title": "ATP",
     "category": "cell",
-    "summary": "以细胞银行为情境认识 ATP 结构和周转。",
+    "summary": "辨认结构，追踪反应，解释能量耦联。",
     "versions": [
+      {
+        "id": "original",
+        "label": "1.0",
+        "edition": "原版",
+        "file": "ATP_细胞能量交换站_v1.0.html",
+        "published": "2026-10-28",
+        "dateNote": "本站首次公开日期；不等同于课件创作日期",
+        "summary": "辨认结构，追踪反应，解释能量耦联。",
+        "features": [
+          "腺嘌呤、核糖、磷酸基团分层辨认",
+          "整体水解反应与泵的工作周期对照",
+          "供需条件控制与 ATP 周转计数"
+        ],
+        "approach": "先分清组成，再观察整体反应与做功耦联，最后理解少量库存的快速周转。",
+        "changes": [
+          "独立课件归档上线。",
+          "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+          "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+        ],
+        "route": "courses/atp/original/",
+        "platformUpdated": "2026-11-04",
+        "bytes": 246478,
+        "contentSha256": "9663581a340329c951b724a167657da02e2b9ee1b0a3e96b28e858ddc45ef6b2",
+        "sourceFilename": "必修1_05-02_ATP_细胞能量交换站_v1.0.html",
+        "preview": {
+          "image": "assets/previews/atp--original.webp",
+          "thumbnail": "assets/previews/atp--original-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "ATP · 原版 v1.0真实课件画面：细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
+          "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
+        },
+        "sourceModifiedAt": "2026-11-03T08:48:22.091Z",
+        "sourceSha256": "635aead4c79670b7f13a71d11fddaae91ab9e4ab7dd29aaeb7413c8c3baa70b5",
+        "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "腺嘌呤、核糖、磷酸基团分层辨认",
+              "整体水解反应与泵的工作周期对照",
+              "供需条件控制与 ATP 周转计数"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          }
+        ],
+        "difference": "本版侧重：腺嘌呤、核糖、磷酸基团分层辨认；整体水解反应与泵的工作周期对照。同号版本以方案名称区分，不视为相互替代。",
+        "suitableFor": "适合围绕腺嘌呤、核糖、磷酸基团分层辨认组织观察与讨论。",
+        "comparisonScope": "第5章 · 第2节"
+      },
       {
         "id": "workbuddy",
         "label": "2.0.1",
@@ -2207,77 +2278,6 @@
         "difference": "本版侧重：荧光恢复条件比较；ATP 部件辨认和水解、合成演示。同号版本以方案名称区分，不视为相互替代。",
         "suitableFor": "适合围绕荧光恢复条件比较组织观察与讨论。",
         "comparisonScope": "第5章 · 第2节"
-      },
-      {
-        "id": "original",
-        "label": "1.0",
-        "edition": "原版",
-        "file": "ATP_细胞能量交换站_v1.0.html",
-        "published": "2026-10-28",
-        "dateNote": "本站首次公开日期；不等同于课件创作日期",
-        "summary": "辨认结构，追踪反应，解释能量耦联。",
-        "features": [
-          "腺嘌呤、核糖、磷酸基团分层辨认",
-          "整体水解反应与泵的工作周期对照",
-          "供需条件控制与 ATP 周转计数"
-        ],
-        "approach": "先分清组成，再观察整体反应与做功耦联，最后理解少量库存的快速周转。",
-        "changes": [
-          "独立课件归档上线。",
-          "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
-          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-          "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
-          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-        ],
-        "route": "courses/atp/original/",
-        "platformUpdated": "2026-11-04",
-        "bytes": 246478,
-        "contentSha256": "9663581a340329c951b724a167657da02e2b9ee1b0a3e96b28e858ddc45ef6b2",
-        "sourceFilename": "必修1_05-02_ATP_细胞能量交换站_v1.0.html",
-        "preview": {
-          "image": "assets/previews/atp--original.webp",
-          "thumbnail": "assets/previews/atp--original-640.webp",
-          "width": 1280,
-          "height": 800,
-          "alt": "ATP · 原版 v1.0真实课件画面：细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
-          "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
-        },
-        "sourceModifiedAt": "2026-11-03T08:48:22.091Z",
-        "sourceSha256": "635aead4c79670b7f13a71d11fddaae91ab9e4ab7dd29aaeb7413c8c3baa70b5",
-        "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
-        "releaseHistory": [
-          {
-            "date": "2026-10-28",
-            "title": "此版本首次在本站公开 / 归档",
-            "changes": [
-              "公开日期不等于原始创作日期。",
-              "腺嘌呤、核糖、磷酸基团分层辨认",
-              "整体水解反应与泵的工作周期对照",
-              "供需条件控制与 ATP 周转计数"
-            ]
-          },
-          {
-            "date": null,
-            "title": "既有维护记录（原记录未逐条标注日期）",
-            "changes": [
-              "独立课件归档上线。",
-              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
-              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
-              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-            ]
-          },
-          {
-            "date": "2026-11-05",
-            "title": "网站版本说明完善",
-            "changes": [
-              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
-            ]
-          }
-        ],
-        "difference": "本版侧重：腺嘌呤、核糖、磷酸基团分层辨认；整体水解反应与泵的工作周期对照。同号版本以方案名称区分，不视为相互替代。",
-        "suitableFor": "适合围绕腺嘌呤、核糖、磷酸基团分层辨认组织观察与讨论。",
-        "comparisonScope": "第5章 · 第2节"
       }
     ],
     "curriculum": {
@@ -2295,13 +2295,13 @@
       "label": "第5章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/atp--workbuddy.webp",
-      "thumbnail": "assets/previews/atp--workbuddy-640.webp",
+      "image": "assets/previews/atp--original.webp",
+      "thumbnail": "assets/previews/atp--original-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "ATP · WorkBuddy 版 v2.0.1真实课件画面：🔬 拆开 ATP：一枚\"现金\"的内部构造",
-      "scene": "🔬 拆开 ATP：一枚\"现金\"的内部构造",
-      "versionId": "workbuddy"
+      "alt": "ATP · 原版 v1.0真实课件画面：细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
+      "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
+      "versionId": "original"
     },
     "inquiry": "细胞怎样支付每一次工作？",
     "activities": [
@@ -2309,9 +2309,9 @@
       "能量耦联"
     ],
     "latestVersionId": "workbuddy",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
-    "preferredVersionId": "workbuddy"
+    "preferredVersionId": "original"
   },
   {
     "id": "respiration",
@@ -2372,76 +2372,6 @@
           "增加内膜对照和人工膜实验",
           "提供真实课件封面、版本对比与独立入口"
         ]
-      },
-      {
-        "id": "workbuddy",
-        "label": "2.0",
-        "edition": "WorkBuddy 版",
-        "file": "workbuddy/5.3细胞呼吸的原理和应用.html",
-        "published": "2026-10-28",
-        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
-        "summary": "从酵母菌实验到呼吸途径，再走向生活应用。",
-        "features": [
-          "酵母菌实验中 CO₂ 和酒精检测",
-          "有氧呼吸三阶段与两类无氧途径",
-          "氧浓度曲线、生活应用与练习"
-        ],
-        "approach": "先根据检测结果判断呼吸方式，再分区追踪过程并迁移到应用。",
-        "changes": [
-          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-          "接入平台导航、打开次数、主题评论与版本记录。",
-          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-        ],
-        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
-        "route": "courses/respiration/workbuddy/",
-        "platformUpdated": "2026-11-04",
-        "bytes": 57124,
-        "contentSha256": "dda17421d6e4ea3aed7c94cd1435bb03e09f86660f22f86a877284f2a2a7a020",
-        "sourceFilename": "5.3细胞呼吸的原理和应用.html",
-        "preview": {
-          "image": "assets/previews/respiration--workbuddy.webp",
-          "thumbnail": "assets/previews/respiration--workbuddy-640.webp",
-          "width": 1280,
-          "height": 800,
-          "alt": "细胞呼吸 · WorkBuddy 版 v2.0真实课件画面：参观主车间：有氧呼吸三阶段",
-          "scene": "参观主车间：有氧呼吸三阶段"
-        },
-        "sourceModifiedAt": "2026-11-03T08:48:22.095Z",
-        "sourceSha256": "dda17421d6e4ea3aed7c94cd1435bb03e09f86660f22f86a877284f2a2a7a020",
-        "design": "用碳与能量的去向追踪反应，再对照有氧和无氧途径。",
-        "releaseHistory": [
-          {
-            "date": "2026-10-28",
-            "title": "此版本首次在本站公开 / 归档",
-            "changes": [
-              "公开日期不等于原始创作日期。",
-              "酵母菌实验中 CO₂ 和酒精检测",
-              "有氧呼吸三阶段与两类无氧途径",
-              "氧浓度曲线、生活应用与练习"
-            ]
-          },
-          {
-            "date": null,
-            "title": "既有维护记录（原记录未逐条标注日期）",
-            "changes": [
-              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-              "接入平台导航、打开次数、主题评论与版本记录。",
-              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-            ]
-          },
-          {
-            "date": "2026-11-05",
-            "title": "网站版本说明完善",
-            "changes": [
-              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
-            ]
-          }
-        ],
-        "difference": "本版侧重：酵母菌实验中 CO₂ 和酒精检测；有氧呼吸三阶段与两类无氧途径。同号版本以方案名称区分，不视为相互替代。",
-        "suitableFor": "适合围绕酵母菌实验中 CO₂ 和酒精检测组织观察与讨论。",
-        "comparisonScope": "第5章 · 第3节"
       },
       {
         "id": "original",
@@ -2513,6 +2443,76 @@
         "difference": "本版侧重：有氧呼吸与无氧途径的过程观察；通过情境比较物质去向与能量变化。同号版本以方案名称区分，不视为相互替代。",
         "suitableFor": "适合围绕有氧呼吸与无氧途径的过程观察组织观察与讨论。",
         "comparisonScope": "第5章 · 第3节"
+      },
+      {
+        "id": "workbuddy",
+        "label": "2.0",
+        "edition": "WorkBuddy 版",
+        "file": "workbuddy/5.3细胞呼吸的原理和应用.html",
+        "published": "2026-10-28",
+        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
+        "summary": "从酵母菌实验到呼吸途径，再走向生活应用。",
+        "features": [
+          "酵母菌实验中 CO₂ 和酒精检测",
+          "有氧呼吸三阶段与两类无氧途径",
+          "氧浓度曲线、生活应用与练习"
+        ],
+        "approach": "先根据检测结果判断呼吸方式，再分区追踪过程并迁移到应用。",
+        "changes": [
+          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+          "接入平台导航、打开次数、主题评论与版本记录。",
+          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+        ],
+        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
+        "route": "courses/respiration/workbuddy/",
+        "platformUpdated": "2026-11-04",
+        "bytes": 57124,
+        "contentSha256": "dda17421d6e4ea3aed7c94cd1435bb03e09f86660f22f86a877284f2a2a7a020",
+        "sourceFilename": "5.3细胞呼吸的原理和应用.html",
+        "preview": {
+          "image": "assets/previews/respiration--workbuddy.webp",
+          "thumbnail": "assets/previews/respiration--workbuddy-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞呼吸 · WorkBuddy 版 v2.0真实课件画面：参观主车间：有氧呼吸三阶段",
+          "scene": "参观主车间：有氧呼吸三阶段"
+        },
+        "sourceModifiedAt": "2026-11-03T08:48:22.095Z",
+        "sourceSha256": "dda17421d6e4ea3aed7c94cd1435bb03e09f86660f22f86a877284f2a2a7a020",
+        "design": "用碳与能量的去向追踪反应，再对照有氧和无氧途径。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "酵母菌实验中 CO₂ 和酒精检测",
+              "有氧呼吸三阶段与两类无氧途径",
+              "氧浓度曲线、生活应用与练习"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+              "接入平台导航、打开次数、主题评论与版本记录。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          }
+        ],
+        "difference": "本版侧重：酵母菌实验中 CO₂ 和酒精检测；有氧呼吸三阶段与两类无氧途径。同号版本以方案名称区分，不视为相互替代。",
+        "suitableFor": "适合围绕酵母菌实验中 CO₂ 和酒精检测组织观察与讨论。",
+        "comparisonScope": "第5章 · 第3节"
       }
     ],
     "curriculum": {
@@ -2544,7 +2544,7 @@
       "比较解释"
     ],
     "latestVersionId": "aerobic-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。",
     "preferredVersionId": "aerobic-atlas-v2",
     "recommendationNote": "有氧呼吸课时可选图谱版。讲酵母菌实验、无氧呼吸和应用时，可在版本表中选择整节课版本。"
@@ -2656,7 +2656,7 @@
       "条件探究"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。",
     "preferredVersionId": "original"
   },
@@ -2767,7 +2767,7 @@
       "数量推演"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。",
     "preferredVersionId": "original"
   },
@@ -2878,7 +2878,7 @@
       "证据推理"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。",
     "preferredVersionId": "original"
   },
@@ -2989,7 +2989,7 @@
       "概念辨析"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。",
     "preferredVersionId": "original"
   },
@@ -3104,7 +3104,7 @@
       "杂交验证"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "让杂交结果与假说检验相互迭代，先做预测再用子代数据判断。",
     "preferredVersionId": "original"
   },
@@ -3211,7 +3211,7 @@
       "数量联动"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先看行为再核算数量，结合细胞类型与题设条件推断配子来源，最后检验推理边界。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -3322,7 +3322,7 @@
       "比较假说"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "围绕果蝇杂交设计与竞争假说，使定位结论来自可比较的证据。",
     "preferredVersionId": "original"
   },
@@ -3429,7 +3429,7 @@
       "系谱破案"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "沿辨显隐、定位置、标基因、算概率推进，让每次定位都有条件支持。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -3609,7 +3609,7 @@
       "证据接力"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以证据发布会组织角色讨论，要求每次结论都对应具体实验。",
     "preferredVersionId": "original"
   },
@@ -3783,7 +3783,7 @@
       "比例计算"
     ],
     "latestVersionId": "blueprint-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "让学生先搭建并找错，再用结构证据检验模型，最后推导碱基比例。",
     "preferredVersionId": "blueprint-v2"
   },
@@ -3892,7 +3892,7 @@
       "用证据判断"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先预测三种复制模型的结果，再用条带与配对检验解释。",
     "preferredVersionId": "original"
   },
@@ -4133,7 +4133,7 @@
       "信息解码"
     ],
     "latestVersionId": "bio-synth-v3",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先检验片段功能，再区分概念层次和序列信息；不同版本提供不同的功能验证与比对任务。",
     "preferredVersionId": "bio-synth-v3"
   },
@@ -4242,7 +4242,7 @@
       "翻译调度"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先解决信息如何传出，再动手配对转录和翻译，用突变沙盒检验序列与产物的联系。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -4416,7 +4416,7 @@
       "环境探究"
     ],
     "latestVersionId": "symphony-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "从可观察表型出发，追踪表达、蛋白质和环境条件；不同版本以温敏性状或多案例画卷展开。",
     "preferredVersionId": "symphony-v2"
   },
@@ -4726,7 +4726,7 @@
       "变异辨析"
     ],
     "latestVersionId": "swiss-v2-1",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先比较分子与组合层面的变化，再要求学生明确新等位基因与新组合的区别；历史单项版可分课使用。",
     "preferredVersionId": "swiss-v2-1"
   },
@@ -4835,7 +4835,7 @@
       "育种推演"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先建立染色体组概念，再追踪发育起点、倍性变化和结构片段去向，用对照解释育种与实验结果。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -5009,7 +5009,7 @@
       "调查设计"
     ],
     "latestVersionId": "nordic-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以调查目标和病例证据决定方法，区分筛查、诊断与遗传风险，不把课堂模型当成实际临床建议。",
     "preferredVersionId": "nordic-v2"
   },
@@ -5128,7 +5128,7 @@
       "自然选择"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先比较处理前后证据，再追踪基因频率与生殖隔离；本版重点覆盖自然选择、种群变化及协同进化，证据主题以导入为主。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -5293,7 +5293,7 @@
       "label": "第1章 · 第1节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "从血管壁的交换切面走到内环境成分分类，再用外液条件变化检验水流方向。",
     "inquiry": "一滴水离开血管后，会走哪条路？",
     "activities": [
@@ -5473,7 +5473,7 @@
       "label": "第1章 · 第2节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "把稳态拆成扰动、响应与恢复，再用同量加酸和器官交换图检查这个解释。",
     "inquiry": "为什么稳定的内环境仍然会波动？",
     "activities": [
@@ -5568,7 +5568,7 @@
         ]
       }
     ],
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "recommendationNote": "本版单独讲第 1 节。需要合讲第 1—2 节，可打开下方的 NEURALINK 综合模拟版。",
     "preferredVersionId": "cell-atlas-v2",
     "latestVersionId": "cell-atlas-v2",
@@ -5841,7 +5841,7 @@
       "label": "第2章 · 第2节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以同一反射通路做刺激和阻断对照，再让铃声和食物的配对次数成为推理线索。",
     "inquiry": "肌肉收缩了，就一定发生了反射吗？",
     "activities": [
@@ -6024,7 +6024,7 @@
       "label": "第2章 · 第3节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "从膜电位的离子基础出发，依次比较双电极读数与跨突触的单向传递。",
     "inquiry": "电信号怎样从膜的一点传到下一个细胞？",
     "activities": [
@@ -6207,7 +6207,7 @@
       "label": "第2章 · 第4节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "先比较皮层代表区，再把相同刺激放入不同排尿回路，以损伤结果判断调节层级。",
     "inquiry": "低级反射保留，为什么仍可能失去有意识的控制？",
     "activities": [
@@ -6390,7 +6390,7 @@
       "label": "第2章 · 第5节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "用能力测试定位受损功能，再用重复、干扰与记忆结果辨析不同阶段。",
     "inquiry": "看得见、说得出和读得懂，是同一项能力吗？",
     "activities": [
@@ -6620,7 +6620,7 @@
       "scene": "盐酸能直接让胰腺分泌吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "hormone-regulation",
@@ -6835,7 +6835,7 @@
       "scene": "缺碘时，为什么 TSH 可能升高？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "neuro-humoral",
@@ -6989,7 +6989,7 @@
       "scene": "缺水后，尿量为何可能下降？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "immune-system",
@@ -7206,7 +7206,7 @@
       "scene": "细胞在哪里成熟，在哪里遇到抗原？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "specific-immunity",
@@ -7411,7 +7411,7 @@
       "scene": "胞外抗原与受感染细胞，处理对象一样吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "immune-disorders",
@@ -7616,7 +7616,7 @@
       "scene": "初次接触为何可以没有明显症状？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "immunity-applications",
@@ -7821,7 +7821,7 @@
       "scene": "主动免疫与被动免疫，哪种来得快？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "auxin",
@@ -7972,7 +7972,7 @@
       "scene": "看见光的是尖端，还是伸长区？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "other-plant-hormones",
@@ -8123,7 +8123,7 @@
       "scene": "GA 与 ABA 怎样影响萌发方向？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "plant-regulators",
@@ -8328,7 +8328,7 @@
       "scene": "剂量多一点，效果一定好吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "plant-environment",
@@ -8479,7 +8479,7 @@
       "scene": "末次照光能否翻转萌发响应？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "population",
@@ -8596,7 +8596,7 @@
       "数量建模"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "将调查方法变为采样任务，用样本推断种群并检查适用条件。",
     "preferredVersionId": "original"
   },
@@ -8692,7 +8692,7 @@
       "scene": "从数量变化来源到样方、标记重捕和非捕获调查，练习用样本认识种群。",
       "versionId": "quantitative-atlas-v1"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "population-growth",
@@ -8786,7 +8786,7 @@
       "scene": "区分数量、增长比例和增长速率，联动λ、管理模型与酵母计数。",
       "versionId": "dynamics-atlas-v1"
     },
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "population-factors",
@@ -8886,7 +8886,7 @@
     ],
     "latestVersionId": "quantitative-atlas-v1",
     "preferredVersionId": "quantitative-atlas-v1",
-    "latestPolicy": "默认优先更新版本；教师指定的课堂优先方案保持，历史入口保留。",
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
     "design": "以四个可回看的问题驱动学术机制图和统计图；把数据、模型、解释与证据边界放在一起，减少零碎操作。"
   },
   {
@@ -8981,7 +8981,7 @@
       "scene": "区分群落的物种组成、种间关系和空间结构。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "community-types-succession",
@@ -9079,7 +9079,7 @@
       "scene": "把不同气候下的群落类型与同一地点随时间发生的演替分开。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-structure",
@@ -9173,7 +9173,7 @@
       "scene": "沿食物网追踪营养关系，辨认生态系统各组成成分。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-energy",
@@ -9267,7 +9267,7 @@
       "scene": "追踪摄入、同化、呼吸及传递，区分现存量和能量通量。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-material-cycle",
@@ -9361,7 +9361,7 @@
       "scene": "把碳循环、生物富集和分解对照实验放在同一节课中比较。",
       "versionId": "workbuddy-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-information",
@@ -9455,7 +9455,7 @@
       "scene": "从蜂舞、种子萌发和植物挥发物比较生态信息。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-stability",
@@ -9549,7 +9549,7 @@
       "scene": "以扰动响应比较抵抗力、恢复力及系统的调节限度。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "human-environment-impact",
@@ -9643,7 +9643,7 @@
       "scene": "从生态需求和再生供给认识人类活动的环境影响。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "biodiversity-conservation",
@@ -9737,7 +9737,7 @@
       "scene": "联系多样性层次、生态价值和栖息地保护。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "ecological-engineering",
@@ -9831,7 +9831,7 @@
       "scene": "用循环农业、人工湿地和矿区修复理解生态工程。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "traditional-fermentation",
@@ -9925,7 +9925,7 @@
       "scene": "从果酒果醋到泡菜、腐乳，比较微生物及其发酵条件。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "microbial-culture",
@@ -10019,7 +10019,7 @@
       "scene": "把无菌操作、纯培养、计数和筛选的证据连起来。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "industrial-fermentation",
@@ -10113,7 +10113,7 @@
       "scene": "沿工业发酵流程观察供氧、移热和产品分离。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "plant-cell-engineering",
@@ -10207,7 +10207,7 @@
       "scene": "追踪离体再生、原生质体融合和植物细胞工程应用。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "animal-cell-engineering",
@@ -10301,7 +10301,7 @@
       "scene": "比较动物细胞培养、干细胞、杂交瘤和核移植的不同终点。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "embryo-engineering",
@@ -10395,7 +10395,7 @@
       "scene": "从配子与受精开始，追踪早期胚胎、移植与分割。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "recombinant-dna-tools",
@@ -10489,7 +10489,7 @@
       "scene": "辨认限制酶、连接酶和载体在重组 DNA 技术中的分工。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "gene-engineering-procedure",
@@ -10583,7 +10583,7 @@
       "scene": "追踪目的基因获取、表达载体构建、导入及检测。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "gene-engineering-applications",
@@ -10677,7 +10677,7 @@
       "scene": "比较作物、动物、医药和食品中的基因工程应用与验证。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "protein-engineering",
@@ -10771,7 +10771,7 @@
       "scene": "通过编码、胰岛素和溶菌酶案例理解蛋白质工程的设计与验证。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "gm-product-safety",
@@ -10865,7 +10865,7 @@
       "scene": "把转基因产品的评估落实到用途、对照、暴露与证据。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "reproductive-cloning",
@@ -10959,7 +10959,7 @@
       "scene": "追踪多莉的来源和实验分母，区分动物克隆与干细胞研究的终点。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   },
   {
     "id": "biological-weapons-ban",
@@ -11053,6 +11053,6 @@
       "scene": "从历史调查和公共卫生响应理解生物武器禁制及和平利用。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "同主题保留独立版本入口。"
+    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
   }
 ]
