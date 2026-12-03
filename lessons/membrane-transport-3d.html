@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="高一人教版必修1第4章第2节，旋转和分步观察钠钾泵、胞吞与胞吐。"><title>3D 膜运输实验室｜主动运输与胞吞、胞吐</title>
+<style>
+:root{color-scheme:light;--ink:#142c27;--muted:#49665d;--paper:#f7f5ed;--line:#c9d6ce;--green:#006650;--stage:#102a2a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,"Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:#00614f}button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b46417;outline-offset:3px}.wrap{width:min(1440px,100% - 40px);margin:auto}.top{padding:17px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);font-size:.88rem}.top a{font-weight:650}.hero{padding:clamp(26px,5vw,64px) 0 24px}.eyebrow{font-size:.82rem;letter-spacing:.12em;color:var(--green);font-weight:750;margin:0 0 8px}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(29px,5vw,63px);line-height:1.10;letter-spacing:-.045em;margin-bottom:12px;font-family:Georgia,"Microsoft YaHei",serif}h2{font-size:clamp(21px,3vw,28px);line-height:1.24;margin-bottom:12px}.hero p:last-child{max-width:70ch;margin-bottom:0;color:var(--muted)}.scenes,.actions,.views,.legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.scenes{padding:0 0 12px}.scenes button,.actions button,.views button,.options button{border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fffef8;padding:8px 13px;min-height:44px}.scenes button[aria-pressed=true],.actions .primary{background:var(--green);border-color:var(--green);color:white}.lab{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(248px,1fr);gap:14px}.model{background:var(--stage);color:#e4fff7;border-radius:16px;overflow:hidden;position:relative;min-width:0}.model canvas{display:block;width:100%;height:clamp(305px,38vw,535px);touch-action:pan-y;cursor:grab}.model canvas:active{cursor:grabbing}.views{padding:10px 14px;border-top:1px solid #466862;color:#c3e1d7;font-size:.82rem}.views button{padding:4px 10px;color:#e8fff6;background:#193a37;border-color:#527068;min-height:38px}.views button[aria-pressed=true]{background:#d6f2e0;color:#102a2a}.brief{border:1px solid var(--line);padding:clamp(15px,2vw,25px);border-radius:16px;background:#fffdf6;display:flex;flex-direction:column;justify-content:space-between;min-height: HIDDEN}.brief p{margin-bottom:14px}.brief .observe{padding:12px 0;border-top:1px solid var(--line);margin:0}.brief .observe strong{color:var(--green)}.brief small{color:var(--muted)}.brief label{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:650}.brief input[type=checkbox]{accent-color:var(--green);width:20px;height:20px}.legend{font-size:.81rem;padding:10px 0;color:var(--muted);gap:7px 17px}.legend b{display:inline-block;width:.75em;height:.75em;border-radius:50%;margin-right:4px}.transport{background:#eaf0e9;border:1px solid var(--line);padding:12px 15px;border-radius:12px}.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:5px}.transport input{width:100%;height:24px;accent-color:var(--green);margin:0 0 8px}.actions button:disabled{opacity:.5;cursor:default}.teaching{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}.teaching section,details{border-top:1px solid var(--line);padding-top:16px}.teaching p{margin-bottom:10px}.options{display:grid;gap:6px}.options button{text-align:left}.options button[aria-pressed=true]{border:2px solid var(--green);background:#e5f2e8}.feedback{min-height:3em;margin-top:9px}summary{font-weight:700;cursor:pointer}details{margin:18px 0}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin-block:10px;min-width:480px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px}footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 28px;color:var(--muted);font-size:.85rem}[hidden]{display:none!important}@media(max-width:820px){.lab{grid-template-columns:1fr}.teaching{grid-template-columns:1fr}.model canvas{height:clamp(305px,64vw,475px)}}@media(max-width:480px){.wrap{width:calc(100% - 24px)}.top{font-size:.76rem}.scenes button{flex:1;min-width:0;white-space:nowrap;font-size:.92rem;padding:7px 5px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.hero{padding-top:clamp(19px,3vw,38px);padding-bottom:17px}.model canvas{height:clamp(288px,28vw,440px)}.transport{grid-column:1/-1}.full,#nextQuestion{border:1px solid var(--line);background:#fffdf6;color:var(--ink);border-radius:8px;padding:6px 12px;min-height:40px}@media(max-width:820px){.model canvas{height:clamp(275px,52vw,390px)}.brief{order:2}}
+</style></head><body>
+<header class="wrap top"><a href="/Biocourse/#choose-courses">← BioCourse 选课</a><span>人教版必修 1　第四章第二节</span><button id="full" class="full" type="button" hidden>全屏</button></header>
+<main class="wrap"><div class="hero"><p class="eyebrow">3D 膜运输实验室</p><h1>主动运输与胞吞、胞吐</h1><p>同一张细胞膜，怎样送走离子，又怎样运出分泌蛋白？转动模型，追踪物质经过的路线。</p></div>
+<div class="scenes" role="group" aria-label="模型场景"><button aria-pressed="true" data-scene="pump">主动运输</button><button aria-pressed="false" data-scene="endo">胞吞</button><button aria-pressed="false" data-scene="exo">胞吐</button></div>
+<div class="lab">
+<div class="model"><canvas id="model" tabindex="0" aria-label="可旋转的细胞膜三维教学模型。方向键可调整视角。" aria-describedby="observation">浏览器无可用画布时，可阅读右侧的各阶段说明。</canvas><div class="views"><button id="orbit" aria-pressed="true">立体视角</button><button id="section" aria-pressed="false">正视切面</button><span>拖动或用方向键旋转</span></div></div>
+<aside class="brief"><div><p class="eyebrow" id="question">问题一</p><h2 id="phase"></h2><p id="explain"></p><p class="observe" id="observation"></p><small id="count"></small></div><label id="atpRow"><input id="atp" type="checkbox" checked> 供应 ATP</label></aside>
+<div class="transport"><div class="meta"><span id="stepStatus"></span><label for="timeline">拖动进度条回看</label></div><input id="timeline" type="range" min="0" max="1000" value="0" aria-label="过程进度"><div class="actions"><button id="prev">上一步</button><button class="primary" id="play">播放</button><button id="next">下一步</button><button id="reset">重置</button></div></div>
+</div>
+<div class="legend" aria-label="模型图例"><span><b style="background:#37ad9f"></b>磷脂双分子层</span><span><b style="background:#f0bd66"></b>主动运输中为载体，胞吞与胞吐中为货物</span><span><b style="background:#65b6ff"></b>Na⁺</span><span><b style="background:#b28afb"></b>K⁺</span></div>
+<div class="teaching"><section><h2>从模型回到教材</h2><p><b>主动运输</b>需要载体和能量，使物质逆浓度梯度跨膜。离子还要考虑膜内外电势。小肠吸收葡萄糖也可由 Na⁺ 梯度间接驱动，该梯度由耗能过程维持。</p><p><b>胞吞与胞吐</b>需要能量，依赖膜的流动性，并有相关蛋白参与。变形虫摄取食物可用胞吞解释，分泌细胞释放蛋白质可用胞吐解释。</p><p>看局部的一次事件：胞吞使一部分细胞膜转为囊泡膜，胞吐将囊泡膜并入细胞膜。细胞长期的膜面积取决于膜的加入与回收。</p></section>
+<section><h2>用证据判断</h2><p id="quizQuestion"></p><div class="options" id="quizOptions"></div><p id="feedback" class="feedback" role="status"></p><button id="nextQuestion" type="button">下一题</button></section></div>
+<details><summary>三种机制怎么区分</summary><div class="table-scroll"><table><thead><tr><th>方式</th><th>路径</th><th>能量与条件</th></tr></thead><tbody><tr><th>协助扩散</th><td>经转运蛋白顺梯度跨膜</td><td>该运输不消耗细胞提供的能量</td></tr><tr><th>主动运输</th><td>载体改变构象，物质逆梯度跨膜</td><td>需要能量，钠钾泵直接利用 ATP</td></tr><tr><th>胞吞与胞吐</th><td>膜包裹或融合，货物随囊泡运输</td><td>需要能量，依赖膜流动性</td></tr></tbody></table></div></details>
+<details><summary>模型范围与资料来源</summary><p>原创几何示意，尺寸和播放速度均未按实际比例。均匀的膜片与轴对称囊泡用于观察空间关系。受体、裂解与融合相关蛋白仅示意或省略。暂停和回拖只控制教学模型。</p><ul><li><a href="https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/9d522562-b529-446c-9b5b-084812beee6e.pkg/pdf.pdf#page=78">人教版《生物学 必修1 分子与细胞》第69–71页</a>，图4-6至4-8。</li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK26896/">Molecular Biology of the Cell：载体与主动运输</a>，钠钾泵构象循环与离子梯度。</li><li><a href="https://openstax.org/books/biology-2e/pages/5-4-bulk-transport">OpenStax Biology 2e：囊泡运输</a>，胞吞与胞吐。</li></ul></details>
+</main><footer class="wrap">林默然的生物互动课堂 · 必修 1 · 3D 膜运输实验室</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const lessons={
+pump:{question:'离子怎样逆梯度跨膜？',observe:'看载体的朝向及 Na⁺、K⁺ 释放的一侧。',steps:[
+ ['内侧结合 Na⁺','朝内的钠钾泵结合细胞质中的 3 个 Na⁺。'],
+ ['供能与构象变化','ATP 被水解，磷酸基团暂时转移到泵上。泵先闭合，再转为朝外。'],
+ ['向外释放 Na⁺','泵朝外，对 Na⁺ 的亲和力降低，3 个 Na⁺ 释放到细胞外。'],
+ ['外侧结合 K⁺','朝外的泵结合 2 个 K⁺，随后去磷酸化并转回朝内。'],
+ ['向内释放 K⁺','2 个 K⁺ 释放到细胞质。一个完整循环消耗 1 个 ATP。']]},
+endo:{question:'货物进入细胞时穿过膜了吗？',observe:'追踪橙色货物所在的空间，以及膜窝的开口。',steps:[
+ ['细胞膜识别货物','示意受体介导的胞吞。细胞外货物与膜上的受体结合。'],
+ ['局部膜向内弯曲','膜窝仍与细胞外连通。货物逐渐被包围，仍位于膜的外侧。'],
+ ['缩颈','膜窝加深，连接细胞表面的膜颈变窄。'],
+ ['分离出囊泡','膜颈断开，囊泡进入细胞内部。'],
+ ['货物留在囊泡腔','货物位于囊泡腔内。由膜包裹进入细胞的过程称为胞吞。']]},
+exo:{question:'囊泡中的货物怎样到细胞外？',observe:'观察分开的两层膜何时连在一起，以及货物通过哪里释放。',steps:[
+ ['分泌囊泡携带货物','蛋白质位于细胞内的分泌囊泡腔中。'],
+ ['囊泡接近细胞膜','囊泡到达细胞膜的细胞质侧。两层膜此时仍彼此分开。'],
+ ['形成融合孔','囊泡膜与细胞膜相接处融合，囊泡腔经开口与细胞外相通。'],
+ ['货物经开口释放','蛋白质经开放的融合孔到细胞外。'],
+ ['囊泡膜并入细胞膜','融合孔扩大，囊泡膜逐渐成为细胞膜的一部分。']]}
+};
+let mode='pump',time=0,playing=false,last=0,angle=-.37,tilt=.49,cut=false,phaseKey='';
+const canvas=$('model'), ctx=canvas.getContext('2d');
+const clamp=(n,low=0,high=1)=>Math.max(low,Math.min(high,n));
+const smooth=n=>{n=clamp(n);return n*n*(3-2*n);};
+const mix=(a,b,p)=>a+(b-a)*p;
+const stage=t=>Math.min(4,Math.floor(t+1e-8));
+const canDrive=()=>mode!=='pump'||$('atp').checked;
+function phaseUi(){
+ const index=stage(time), off=!canDrive();
+ $('timeline').value=Math.round(time*250);
+ $('timeline').setAttribute('aria-valuetext',off?'无 ATP，停在结合阶段':lessons[mode].steps[index][0]);
+ const key=mode+index+off;
+ if(key!==phaseKey){
+  phaseKey=key;
+  const [title,body]=lessons[mode].steps[index];
+  $('question').textContent=lessons[mode].question;
+  $('phase').textContent=off?'ATP 关闭，泵停在内侧':title;
+  $('explain').textContent=off?'Na⁺ 可以结合，但在这个对照模型中泵不能完成 ATP 驱动的构象循环。':'第 '+(index+1)+' 步　'+body;
+  $('observation').textContent=lessons[mode].observe;
+  $('stepStatus').textContent='第 '+(index+1)+' / 5 步 · 教学模型';
+ }
+ $('count').textContent=mode==='pump'?`本轮已释放：向外 ${time>=2?3:0} 个 Na⁺ · 向内 ${time>=4?2:0} 个 K⁺`:'模型为局部膜示意，未按比例。';
+ $('prev').disabled=time===0||off;
+ $('next').disabled=time>=4||off;
+ $('timeline').disabled=off;
+ $('play').disabled=off;
+ $('play').textContent=playing?'暂停':time>=4?'重播':'播放';
+}
+const TAU=2*Math.PI;
+function paint(){
+ if(!ctx)return;
+ const box=canvas.getBoundingClientRect(), dpr=Math.min(devicePixelRatio||1,2);
+ if(!box.width||!box.height)return;
+ const W=box.width,H=box.height;
+ if(canvas.width!==Math.round(W*dpr)||canvas.height!==Math.round(H*dpr)){canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);}
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ const bg=ctx.createRadialGradient(W*.5,H*.45,10,W*.5,H*.45,W*.65);
+ bg.addColorStop(0,'#214946');bg.addColorStop(1,'#102a2a');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ ctx.strokeStyle='#80bca415';ctx.lineWidth=1;
+ for(let x=14;x<W;x+=26){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
+ for(let y=14;y<H;y+=26){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
+ const az=cut?0:angle, elevation=cut?0:tilt, ca=Math.cos(az),sa=Math.sin(az),ce=Math.cos(elevation),se=Math.sin(elevation);
+ const S=Math.min(W/13,H/10.4), cx=W*.5,cy=H*.47, items=[];
+ const project=([x,y,z])=>{const rx=x*ca-z*sa,rz=x*sa+z*ca;return [cx+rx*S,cy-(y*ce-rz*se)*S,rz*ce+y*se];};
+ const poly=(points,color,border)=>{const p=points.map(project);items.push({p,color,border,z:p.reduce((s,x)=>s+x[2],0)/p.length});};
+ const ball=(pos,r,color,letter='',alpha=1)=>{const p=project(pos);items.push({ball:true,p,r:r*S,color,letter,alpha,z:p[2]+r*.38});};
+ function surface(profile, palette, sector=cut?Math.PI:TAU){
+   const slices=32, start=cut?Math.PI:0;
+   for(let l=0;l<profile.length-1;l++)for(let i=0;i<slices;i++){
+     const th=start+i*sector/slices, end=start+(i+1)*sector/slices;
+     const coord=([r,y],a)=>[r*Math.cos(a),y,r*Math.sin(a)];
+     const front=(Math.sin((th+end)/2+az)>.22);
+     if(!cut&&mode==='pump'&&front&&profile[l][0]>1&&Math.abs(profile[l][1])<.14&&Math.abs(profile[l+1][1])<.14)continue;
+     const light=Math.round(2+1.8*Math.sin(th+.62));
+     poly([coord(profile[l],th),coord(profile[l],end),coord(profile[l+1],end),coord(profile[l+1],th)],palette[light],palette[light]);
+   }
+ }
+ const greens=['#27786f','#2d9285','#38a99a','#54baaa','#7ecbb7'];
+ const underside=['#145451','#186e66','#218379','#329e8d','#50a897'];
+ function membrane(points){
+  surface(points.map(([r,y])=>[r,y-.105]),underside);
+  surface(points.map(([r,y])=>[r,y+.105]),greens);
+  const rim=points[0], inner=points.at(-1);
+  surface([[rim[0],rim[1]-.105],[rim[0],rim[1]+.105]],underside);
+  if(inner[0]>.01)surface([[inner[0],inner[1]-.105],[inner[0],inner[1]+.105]],underside);
+  if(cut) for(const sign of [-1,1])for(let i=0;i<points.length-1;i++){
+    const [r,y]=points[i], [s,v]=points[i+1];
+    poly([[sign*r,y-.105,.02],[sign*s,v-.105,.02],[sign*s,v+.105,.02],[sign*r,y+.105,.02]],'#99dcc4','#7bbba9');
+  }
+ }
+ function sac(y,r){
+  const profile=Array.from({length:17},(_,i)=>[r*Math.sin(i*Math.PI/16),y+r*Math.cos(i*Math.PI/16)]);
+  surface(profile,greens,Math.PI);
+  if(!cut)surface(profile,underside,TAU);
+ }
+ function pit(mouth,depth,bowl){
+  membrane([[5.25,0],[4.8,0],[3.2,0],[mouth+.22,0],[mouth,-depth*.15],[bowl,-depth*.43],[bowl*.92,-depth*.7],[bowl*.53,-depth*.91],[0,-depth]]);
+ }
+ const t=time;
+ if(mode==='pump'){
+  membrane([[5.25,0],[4.7,0],[3.15,0],[1.12,0]]);
+  const outward=smooth(t-1)*(1-smooth(t-3));
+  const shut=.18*Math.sin(clamp(t/4)*Math.PI);
+  for(const sign of [-1,1]){
+   ball([sign*(.7+shut),mix(-.26,.30,outward),.05],.82,'#c38942');
+   ball([sign*(.55+shut),mix(.50,-.47,outward),-.22],.56,'#e8ac60');
+   ball([sign*.72,-.92,-.22],.42,'#ae7134');
+  }
+  const naY=t<=1?mix(-1.68,-.42,smooth(t)):t<=2?mix(-.42,1.67,smooth(t-1)):1.67;
+  const naX=t<2?mix(.69,.27,Math.sin(Math.PI*t/2)):mix(.69,1.44,smooth(t-2));
+  [-1,0,1].forEach((n,i)=>ball([n*naX,naY,(i===1?.55:.18)],.26,'#65b6ff','Na'));
+  const kY=t<=2?2.65:t<=3?mix(2.65,.45,smooth(t-2)):mix(.45,-1.74,smooth(t-3));
+  [-1,1].forEach(n=>ball([n*mix(1.22,.29,Math.sin(clamp((t-2)/2)*Math.PI)),kY,-.39],.27,'#b28afb','K'));
+  if(t>=.95&&t<3.33&&canDrive())ball([1.11,-.91,.52],.26,'#ffe09d','P');
+ }else{
+  const cargo=(y,x=0)=>{ball([x,y,.19],.39,'#ffbd64','货');ball([x+.31,y+.28,-.12],.19,'#ffd990');ball([x-.31,y-.24,0],.17,'#f49d55');};
+  if(mode==='endo'){
+   if(t<3){
+    const depth=.08+2.9*smooth(t/3),mouth=mix(1.37,.05,smooth((t-1.1)/1.9));
+    pit(mouth,depth,Math.max(mouth,1.11));
+    cargo(mix(.57,-1.89,smooth(t/3)));
+   }else{
+    const y=mix(-1.89,-2.82,smooth(t-3));
+    membrane([[5.25,0],[3,0],[0,0]]);sac(y,1.04);cargo(y);
+   }
+  }else{
+   if(t<2){
+    const y=mix(-3.04,-1.14,smooth(t/2));
+    membrane([[5.25,0],[3,0],[0,0]]);sac(y,1.04);cargo(y);
+   }else{
+    const q=clamp((t-2)/2),mouth=mix(.16,2.35,smooth(q)),depth=mix(2.28,.02,smooth(q));
+    pit(mouth,depth,Math.max(1.06,mouth*.84));cargo(mix(-1.14,2.34,smooth((t-2)/1.32)));
+   }
+  }
+ }
+ items.sort((a,b)=>a.z-b.z);
+ for(const o of items){
+  if(o.ball){
+   const [x,y]=o.p,r=o.r;
+   ctx.globalAlpha=o.alpha;
+   const shade=ctx.createRadialGradient(x-r*.29,y-r*.34,1,x,y,r);
+   shade.addColorStop(0,'#f8fffa');shade.addColorStop(.30,o.color);shade.addColorStop(1,o.color+'97');
+   ctx.fillStyle=shade;ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill();ctx.globalAlpha=1;
+   if(o.letter&&r>7){ctx.fillStyle='#102824';ctx.font='bold '+Math.max(8,r*.9)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(o.letter,x,y+.5);}
+  }else{
+   ctx.beginPath();ctx.moveTo(...o.p[0].slice(0,2));for(const p of o.p.slice(1))ctx.lineTo(p[0],p[1]);
+   ctx.closePath();ctx.fillStyle=o.color;ctx.fill();ctx.strokeStyle=o.border;ctx.lineWidth=.6;ctx.stroke();
+  }
+ }
+ ctx.font='600 14px system-ui';ctx.textBaseline='middle';ctx.textAlign='left';
+ function label(text,y){
+  const w=ctx.measureText(text).width+22;
+  ctx.fillStyle='#0e2423';ctx.beginPath();ctx.roundRect(14,y-14,w,28,6);ctx.fill();
+  ctx.fillStyle='#eefff6';ctx.fillText(text,25,y);
+ }
+ label('细胞外',22);label('细胞质侧',H-23);
+}
+function render(){phaseUi();paint();}
+function pause(){playing=false;last=0;}
+function seek(v){pause();time=canDrive()?clamp(v,0,4):0;render();}
+function tick(now){if(!playing)return;time=clamp(time+(last?Math.min((now-last)/1000,.05):0)*.61,0,4);last=now;if(time>=4)pause();render();if(playing)requestAnimationFrame(tick);}
+$('play').onclick=()=>{if(playing){pause();render();return;}if(!canDrive())return;if(time>=4)time=0;playing=true;last=0;render();requestAnimationFrame(tick);};
+$('timeline').oninput=e=>seek(e.target.value/250);
+$('prev').onclick=()=>seek(Math.ceil(time-1e-8)-1);
+$('next').onclick=()=>seek(stage(time)+1);
+$('reset').onclick=()=>seek(0);
+$('atp').onchange=()=>seek(0);
+document.querySelectorAll('[data-scene]').forEach(b=>b.onclick=()=>{mode=b.dataset.scene;$('atpRow').hidden=mode!=='pump';document.querySelectorAll('[data-scene]').forEach(x=>x.setAttribute('aria-pressed',x===b));seek(0);});
+function view(section){cut=section;angle=-.37;tilt=.49;$('section').setAttribute('aria-pressed',cut);$('orbit').setAttribute('aria-pressed',!cut);paint();}
+$('orbit').onclick=()=>view(false);$('section').onclick=()=>view(true);
+let pointer;
+canvas.onpointerdown=e=>{pointer={id:e.pointerId,x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;rotate((e.clientX-pointer.x)*.009,(e.clientY-pointer.y)*.006);pointer.x=e.clientX;pointer.y=e.clientY;};
+canvas.onlostpointercapture=()=>{pointer=null;};
+function rotate(x,y){if(cut)view(false);angle+=x;tilt=clamp(tilt+y,.05,1);paint();}
+canvas.onkeydown=e=>{const moves={ArrowLeft:[-.14,0],ArrowRight:[.14,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]};if(moves[e.key]){e.preventDefault();rotate(...moves[e.key]);}};
+if(document.documentElement.requestFullscreen&&window===window.top){$('full').hidden=false;$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{}};document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'退出全屏':'全屏';});}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();render();}});
+new ResizeObserver(paint).observe(canvas);
+const quiz=[
+ ['关闭 ATP 后，钠钾泵为何没有把 Na⁺ 送出？',['Na⁺ 无法结合载体','驱动构象变化的能量供应被切断','细胞膜失去流动性'],1,'Na⁺ 可以结合。ATP 驱动的构象循环中断，泵无法正常完成转运。'],
+ ['胞吞形成封闭囊泡后，货物位于哪里？',['直接进入细胞质基质','停留在细胞膜的疏水层中','在囊泡腔内'],2,'货物随形成的囊泡进入细胞，位置仍在囊泡腔内。'],
+ ['哪项观察支持发生了胞吐？',['囊泡膜与细胞膜融合，货物经开口排出','载体将三个 Na⁺ 送到细胞外','细胞外货物被膜窝包裹'],0,'囊泡膜融合形成开口，囊泡腔与细胞外相通。']
+];
+let quizIndex=0;
+function showQuiz(){
+ const [q,opts,answer,reason]=quiz[quizIndex];
+ $('quizQuestion').textContent=`第 ${quizIndex+1}/${quiz.length} 题 · ${q}`;$('feedback').textContent='';$('quizOptions').replaceChildren();
+ opts.forEach((v,i)=>{
+  const button=document.createElement('button');button.type='button';button.textContent=v;button.setAttribute('aria-pressed','false');
+  button.onclick=()=>{for(const b of $('quizOptions').children)b.setAttribute('aria-pressed',b===button);$('feedback').textContent=(i===answer?'答对了。':'再比较一下。')+reason;};
+  $('quizOptions').append(button);
+ });
+}
+$('nextQuestion').onclick=()=>{quizIndex=(quizIndex+1)%quiz.length;showQuiz();$('quizOptions').firstElementChild.focus();};
+showQuiz();render();
+</script></body></html>

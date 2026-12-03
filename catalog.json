@@ -2567,8 +2567,58 @@
     "id": "active",
     "title": "主动运输与胞吞胞吐",
     "category": "cell",
-    "summary": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。 新增“下一步怎么操作”的课堂定位提示。",
+    "summary": "转动三维膜模型，单步观察钠钾泵、胞吞和胞吐。",
     "versions": [
+      {
+        "id": "membrane-transport-3d",
+        "edition": "3D 膜运输实验室",
+        "label": "3.0",
+        "file": "lessons/membrane-transport-3d.html",
+        "published": "2026-12-03",
+        "dateNote": "首次公开此三维讲授版本。",
+        "summary": "转动三维膜模型，单步观察钠钾泵、胞吞和胞吐。",
+        "features": [
+          "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
+          "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
+          "可旋转模型、正视切面和三道课堂练习"
+        ],
+        "approach": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
+        "design": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
+        "difference": "新增可旋转的三维膜模型、切面视图、共用进度条及 ATP 对照。",
+        "suitableFor": "适合高一新授、投屏逐步讲解与课后自主回看。",
+        "comparisonScope": "第4章 · 第2节",
+        "changes": [
+          "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
+          "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
+          "可旋转模型、正视切面和三道课堂练习"
+        ],
+        "sourceFilename": "membrane-transport-3d.html",
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "ad03ee7f6215e4644a9203f39c6d7db8e494a460df19f54391d27c35702cfb21",
+        "contentSha256": "ad03ee7f6215e4644a9203f39c6d7db8e494a460df19f54391d27c35702cfb21",
+        "route": "courses/active/membrane-transport-3d/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 22551,
+        "preview": {
+          "image": "assets/previews/active--membrane-transport-3d.webp",
+          "thumbnail": "assets/previews/active--membrane-transport-3d-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "主动运输与胞吞胞吐 · 3D 课件膜模型",
+          "scene": "从三维切开的膜片观察钠钾泵。"
+        },
+        "releaseHistory": [
+          {
+            "date": "2026-12-03",
+            "title": "3D 膜运输实验室上线",
+            "changes": [
+              "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
+              "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
+              "可旋转模型、正视切面和三道课堂练习"
+            ]
+          }
+        ]
+      },
       {
         "id": "counterflow-v2-guided-20261203",
         "label": "2.1",
@@ -2875,23 +2925,23 @@
       "label": "第4章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/active--counterflow-v2-guided-20261203.webp",
-      "thumbnail": "assets/previews/active--counterflow-v2-guided-20261203-640.webp",
+      "image": "assets/previews/active--membrane-transport-3d.webp",
+      "thumbnail": "assets/previews/active--membrane-transport-3d-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "主动运输与胞吞胞吐 · GPT课堂定位版真实画面",
-      "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。",
-      "versionId": "counterflow-v2-guided-20261203"
+      "alt": "主动运输与胞吞胞吐 · 3D 课件膜模型",
+      "scene": "从三维切开的膜片观察钠钾泵。",
+      "versionId": "membrane-transport-3d"
     },
-    "inquiry": "不直接用ATP，葡萄糖也能逆流进入吗？",
+    "inquiry": "离子与分泌蛋白，经过细胞膜的路线一样吗？",
     "activities": [
-      "协同转运",
-      "囊泡追踪"
+      "三维演示",
+      "膜形变追踪"
     ],
-    "latestVersionId": "counterflow-v2-guided-20261203",
-    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
-    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。 用“当前动作—观察目标—定位入口”降低操作负担。",
-    "preferredVersionId": "counterflow-v2-guided-20261203"
+    "latestVersionId": "membrane-transport-3d",
+    "latestPolicy": "默认推荐 3D 膜运输实验室，可按课堂任务选择已有版本。",
+    "design": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
+    "preferredVersionId": "membrane-transport-3d"
   },
   {
     "id": "enzyme",
