@@ -3,8 +3,87 @@
     "id": "cell-basics",
     "title": "细胞是生命活动的基本单位",
     "category": "cell",
-    "summary": "修复细胞学说档案，验证病毒宿主依赖，再建立卧龙生命系统模型。",
+    "summary": "修复细胞学说档案，验证病毒宿主依赖，再建立卧龙生命系统模型。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "interactive-v1-0-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_cell-basics_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "修复细胞学说档案，验证病毒宿主依赖，再建立卧龙生命系统模型。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "历史透镜、细胞分裂证据与同行评审",
+          "T2宿主比较和同位素标记顺序",
+          "三物种层级塔、生态采样判定与PBL结项报告"
+        ],
+        "approach": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/cell-basics/interactive-v1-0-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "contentSha256": "6d954bbc687dcfbdbcb2a7075cfeceb5fb8e2d8229944572e549627307075edd",
+        "sourceFilename": "课堂定位_cell-basics_v1.1.html",
+        "bytes": 127272,
+        "preview": {
+          "image": "assets/previews/cell-basics--interactive-v1-0-guided-20261203.webp",
+          "thumbnail": "assets/previews/cell-basics--interactive-v1-0-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞是生命活动的基本单位 · GPT课堂定位版真实画面",
+          "scene": "让证据，覆盖一张错误的手稿。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "6d954bbc687dcfbdbcb2a7075cfeceb5fb8e2d8229944572e549627307075edd",
+        "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "历史透镜、细胞分裂证据与同行评审",
+              "T2宿主比较和同位素标记顺序",
+              "三物种层级塔、生态采样判定与PBL结项报告"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "本次从本机课堂目录同步上线，保留其他版本。",
+              "接入返回导航、分版访客估算和打开次数、版本记录及公开反馈。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于PBL策展版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第1章 · 第1节"
+      },
       {
         "id": "interactive-v1-0",
         "label": "1.0",
@@ -88,30 +167,109 @@
       "label": "第1章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/cell-basics--interactive-v1-0.webp",
-      "thumbnail": "assets/previews/cell-basics--interactive-v1-0-640.webp",
+      "image": "assets/previews/cell-basics--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/cell-basics--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞是生命活动的基本单位 · PBL策展版 v1.0真实课件画面：让证据，覆盖一张错误的手稿。",
+      "alt": "细胞是生命活动的基本单位 · GPT课堂定位版真实画面",
       "scene": "让证据，覆盖一张错误的手稿。",
-      "versionId": "interactive-v1-0"
+      "versionId": "interactive-v1-0-guided-20261203"
     },
     "inquiry": "生命的边界，能用什么证据说明？",
     "activities": [
       "证据修正",
       "层级建模"
     ],
-    "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。",
-    "preferredVersionId": "interactive-v1-0"
+    "latestVersionId": "interactive-v1-0-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "interactive-v1-0-guided-20261203"
   },
   {
     "id": "cell-diversity",
     "title": "细胞的多样性和统一性",
     "category": "cell",
-    "summary": "在镜检与物种分拣中辨认原核、真核和非细胞结构的边界。",
+    "summary": "在镜检与物种分拣中辨认原核、真核和非细胞结构的边界。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "interactive-v1-0-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_cell-diversity_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "在镜检与物种分拣中辨认原核、真核和非细胞结构的边界。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "高低倍镜切换、移片方向与视野计数",
+          "八种生物扫描与分类通关",
+          "蓝细菌、支原体情境及统一性快问快答"
+        ],
+        "approach": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/cell-diversity/interactive-v1-0-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "contentSha256": "413fdc27fafce16a8c3233066114cc06901d19ade52d3afff5c8f4e404e937aa",
+        "sourceFilename": "课堂定位_cell-diversity_v1.1.html",
+        "bytes": 114923,
+        "preview": {
+          "image": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203.webp",
+          "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞的多样性和统一性 · GPT课堂定位版真实画面",
+          "scene": "你的手向左，物像往哪走？"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "413fdc27fafce16a8c3233066114cc06901d19ade52d3afff5c8f4e404e937aa",
+        "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "高低倍镜切换、移片方向与视野计数",
+              "八种生物扫描与分类通关",
+              "蓝细菌、支原体情境及统一性快问快答"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "本次从本机课堂目录同步上线，保留其他版本。",
+              "接入返回导航、分版访客估算和打开次数、版本记录及公开反馈。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于镜检海关版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第1章 · 第2节"
+      },
       {
         "id": "interactive-v1-0",
         "label": "1.0",
@@ -195,30 +353,109 @@
       "label": "第1章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/cell-diversity--interactive-v1-0.webp",
-      "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-640.webp",
+      "image": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的多样性和统一性 · 镜检海关版 v1.0真实课件画面：你的手向左，物像往哪走？",
+      "alt": "细胞的多样性和统一性 · GPT课堂定位版真实画面",
       "scene": "你的手向左，物像往哪走？",
-      "versionId": "interactive-v1-0"
+      "versionId": "interactive-v1-0-guided-20261203"
     },
     "inquiry": "名字会骗人，细胞结构会吗？",
     "activities": [
       "镜检实操",
       "物种分拣"
     ],
-    "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。",
-    "preferredVersionId": "interactive-v1-0"
+    "latestVersionId": "interactive-v1-0-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "interactive-v1-0-guided-20261203"
   },
   {
     "id": "elements",
     "title": "细胞中的元素和化合物",
     "category": "cell",
-    "summary": "从质量守恒到分子显色，以试错与对照解释物质鉴定实验。",
+    "summary": "从质量守恒到分子显色，以试错与对照解释物质鉴定实验。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "interactive-v1-0-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_elements_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "从质量守恒到分子显色，以试错与对照解释物质鉴定实验。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "鲜干重守恒模型与大量、微量元素分拣",
+          "真实食材本底与纯物质对照",
+          "斐林、双缩脲、苏丹III实操及稀释校准"
+        ],
+        "approach": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/elements/interactive-v1-0-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "contentSha256": "b20223723e79951a518f126973e3406d8ecadf5374930e596f96c076d8ea3f64",
+        "sourceFilename": "课堂定位_elements_v1.1.html",
+        "bytes": 117150,
+        "preview": {
+          "image": "assets/previews/elements--interactive-v1-0-guided-20261203.webp",
+          "thumbnail": "assets/previews/elements--interactive-v1-0-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞中的元素和化合物 · GPT课堂定位版真实画面",
+          "scene": "拿走的是水，为什么元素会换座？"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "b20223723e79951a518f126973e3406d8ecadf5374930e596f96c076d8ea3f64",
+        "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "鲜干重守恒模型与大量、微量元素分拣",
+              "真实食材本底与纯物质对照",
+              "斐林、双缩脲、苏丹III实操及稀释校准"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "本次从本机课堂目录同步上线，保留其他版本。",
+              "接入返回导航、分版访客估算和打开次数、版本记录及公开反馈。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于包豪斯实验版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第2章 · 第1节"
+      },
       {
         "id": "interactive-v1-0",
         "label": "1.0",
@@ -302,30 +539,109 @@
       "label": "第2章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/elements--interactive-v1-0.webp",
-      "thumbnail": "assets/previews/elements--interactive-v1-0-640.webp",
+      "image": "assets/previews/elements--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/elements--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的元素和化合物 · 包豪斯实验版 v1.0真实课件画面：拿走的是水，为什么元素会换座？",
+      "alt": "细胞中的元素和化合物 · GPT课堂定位版真实画面",
       "scene": "拿走的是水，为什么元素会换座？",
-      "versionId": "interactive-v1-0"
+      "versionId": "interactive-v1-0-guided-20261203"
     },
     "inquiry": "抽走水分，元素排名为什么会变？",
     "activities": [
       "元素称量",
       "显色实验"
     ],
-    "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。",
-    "preferredVersionId": "interactive-v1-0"
+    "latestVersionId": "interactive-v1-0-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "interactive-v1-0-guided-20261203"
   },
   {
     "id": "inorganics",
     "title": "细胞中的无机物",
     "category": "cell",
-    "summary": "通过水分子、抗逆调节和缺素回补实验理解水与无机盐的功能。",
+    "summary": "通过水分子、抗逆调节和缺素回补实验理解水与无机盐的功能。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "interactive-v1-0-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_inorganics_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "通过水分子、抗逆调节和缺素回补实验理解水与无机盐的功能。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "水分子极性、氢键及种子失水观察",
+          "自由水与结合水、生理状态联动",
+          "离子功能诊断与植物缺素回补实验"
+        ],
+        "approach": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/inorganics/interactive-v1-0-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "contentSha256": "9afe6d4f239e9a807ab159fa646a65d61457a22178f42cc6540cb1838802841c",
+        "sourceFilename": "课堂定位_inorganics_v1.1.html",
+        "bytes": 97446,
+        "preview": {
+          "image": "assets/previews/inorganics--interactive-v1-0-guided-20261203.webp",
+          "thumbnail": "assets/previews/inorganics--interactive-v1-0-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞中的无机物 · GPT课堂定位版真实画面",
+          "scene": "水的“引力魔术”，先从正负两端开始。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "9afe6d4f239e9a807ab159fa646a65d61457a22178f42cc6540cb1838802841c",
+        "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "水分子极性、氢键及种子失水观察",
+              "自由水与结合水、生理状态联动",
+              "离子功能诊断与植物缺素回补实验"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "本次从本机课堂目录同步上线，保留其他版本。",
+              "接入返回导航、分版访客估算和打开次数、版本记录及公开反馈。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于深空维生版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第2章 · 第2节"
+      },
       {
         "id": "interactive-v1-0",
         "label": "1.0",
@@ -409,30 +725,109 @@
       "label": "第2章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/inorganics--interactive-v1-0.webp",
-      "thumbnail": "assets/previews/inorganics--interactive-v1-0-640.webp",
+      "image": "assets/previews/inorganics--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/inorganics--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的无机物 · 深空维生版 v1.0真实课件画面：水的“引力魔术”，先从正负两端开始。",
+      "alt": "细胞中的无机物 · GPT课堂定位版真实画面",
       "scene": "水的“引力魔术”，先从正负两端开始。",
-      "versionId": "interactive-v1-0"
+      "versionId": "interactive-v1-0-guided-20261203"
     },
     "inquiry": "一滴水，怎样维持生命的平衡？",
     "activities": [
       "微观观察",
       "缺素探究"
     ],
-    "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。",
-    "preferredVersionId": "interactive-v1-0"
+    "latestVersionId": "interactive-v1-0-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "interactive-v1-0-guided-20261203"
   },
   {
     "id": "carbohydrate-lipid",
     "title": "细胞中的糖类和脂质",
     "category": "cell",
-    "summary": "用分子拼装、等质量氧化比较和种子时间轴探究糖类与脂质。",
+    "summary": "用分子拼装、等质量氧化比较和种子时间轴探究糖类与脂质。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "interactive-v1-0-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_carbohydrate-lipid_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "用分子拼装、等质量氧化比较和种子时间轴探究糖类与脂质。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "单糖拼装、糖类分类及显色对照",
+          "脂肪酸结构与等质量氧化比较",
+          "油料种子曲线、糖脂转化和闯关题"
+        ],
+        "approach": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/carbohydrate-lipid/interactive-v1-0-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "contentSha256": "4b8e24a4a70e290c8c15242dcebe8ed3e79ade0e2d402c6d4020eac2c9f91795",
+        "sourceFilename": "课堂定位_carbohydrate-lipid_v1.1.html",
+        "bytes": 99597,
+        "preview": {
+          "image": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203.webp",
+          "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞中的糖类和脂质 · GPT课堂定位版真实画面",
+          "scene": "糖类，不只是“甜甜的一块”。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "4b8e24a4a70e290c8c15242dcebe8ed3e79ade0e2d402c6d4020eac2c9f91795",
+        "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "单糖拼装、糖类分类及显色对照",
+              "脂肪酸结构与等质量氧化比较",
+              "油料种子曲线、糖脂转化和闯关题"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "本次从本机课堂目录同步上线，保留其他版本。",
+              "接入返回导航、分版访客估算和打开次数、版本记录及公开反馈。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于能量造物版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第2章 · 第3节"
+      },
       {
         "id": "interactive-v1-0",
         "label": "1.0",
@@ -516,30 +911,111 @@
       "label": "第2章 · 第3节"
     },
     "preview": {
-      "image": "assets/previews/carbohydrate-lipid--interactive-v1-0.webp",
-      "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-640.webp",
+      "image": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的糖类和脂质 · 能量造物版 v1.0真实课件画面：糖类，不只是“甜甜的一块”。",
+      "alt": "细胞中的糖类和脂质 · GPT课堂定位版真实画面",
       "scene": "糖类，不只是“甜甜的一块”。",
-      "versionId": "interactive-v1-0"
+      "versionId": "interactive-v1-0-guided-20261203"
     },
     "inquiry": "同样储存能量，糖和脂肪有何不同？",
     "activities": [
       "分子拼装",
       "曲线推演"
     ],
-    "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。",
-    "preferredVersionId": "interactive-v1-0"
+    "latestVersionId": "interactive-v1-0-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "interactive-v1-0-guided-20261203"
   },
   {
     "id": "protein",
     "title": "蛋白质",
     "category": "cell",
-    "summary": "从氨基酸到空间结构，理解生命活动的主要承担者。",
+    "summary": "从氨基酸到空间结构，理解生命活动的主要承担者。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_protein_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "从氨基酸到空间结构，理解生命活动的主要承担者。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "识别氨基酸共同结构与 R 基差异",
+          "逐步形成肽键并观察脱水缩合",
+          "切换蛋白质结构模型，完成结构功能匹配"
+        ],
+        "approach": "先辨认组成，再连接与折叠，最后让学生用结构证据解释功能。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/protein/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 208498,
+        "contentSha256": "f5dbd27f64a6797f46b0d1ce0be78e407bf1aaaf57997121a9dd31addfe7b0d3",
+        "sourceFilename": "课堂定位_protein_v1.1.html",
+        "preview": {
+          "image": "assets/previews/protein--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/protein--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "蛋白质 · GPT课堂定位版真实画面",
+          "scene": "蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "f5dbd27f64a6797f46b0d1ce0be78e407bf1aaaf57997121a9dd31addfe7b0d3",
+        "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-27",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "识别氨基酸共同结构与 R 基差异",
+              "逐步形成肽键并观察脱水缩合",
+              "切换蛋白质结构模型，完成结构功能匹配"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第2章 · 第4节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -627,30 +1103,111 @@
       "label": "第2章 · 第4节"
     },
     "preview": {
-      "image": "assets/previews/protein--original.webp",
-      "thumbnail": "assets/previews/protein--original-640.webp",
+      "image": "assets/previews/protein--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/protein--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "蛋白质 · 原版 v1.0真实课件画面：蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。",
+      "alt": "蛋白质 · GPT课堂定位版真实画面",
       "scene": "蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "一条肽链，怎样折叠出不同功能？",
     "activities": [
       "结构探索",
       "脱水缩合"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "nucleic",
     "title": "核酸",
     "category": "cell",
-    "summary": "亲手组装核苷酸，用互补规则认识遗传信息。",
+    "summary": "亲手组装核苷酸，用互补规则认识遗传信息。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_nucleic_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "亲手组装核苷酸，用互补规则认识遗传信息。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "DNA 与 RNA 核苷酸组装校验",
+          "碱基配对任务与序列切换",
+          "双螺旋模型及骨架、氢键分层观察"
+        ],
+        "approach": "两人分别担任构建员与校验员，从单位组成推进到序列与结构。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/nucleic/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 119347,
+        "contentSha256": "4c3e63fc995700d50ce235f960b0ac15d7ba68334556013680065bd88ce4544a",
+        "sourceFilename": "课堂定位_nucleic_v1.1.html",
+        "preview": {
+          "image": "assets/previews/nucleic--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/nucleic--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "核酸 · GPT课堂定位版真实画面",
+          "scene": "从平面，走向双螺旋"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "4c3e63fc995700d50ce235f960b0ac15d7ba68334556013680065bd88ce4544a",
+        "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-27",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "DNA 与 RNA 核苷酸组装校验",
+              "碱基配对任务与序列切换",
+              "双螺旋模型及骨架、氢键分层观察"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第2章 · 第5节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -738,30 +1295,111 @@
       "label": "第2章 · 第5节"
     },
     "preview": {
-      "image": "assets/previews/nucleic--original.webp",
-      "thumbnail": "assets/previews/nucleic--original-640.webp",
+      "image": "assets/previews/nucleic--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/nucleic--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "核酸 · 原版 v1.0真实课件画面：从平面，走向双螺旋",
+      "alt": "核酸 · GPT课堂定位版真实画面",
       "scene": "从平面，走向双螺旋",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "四种碱基，如何写下生命的信息？",
     "activities": [
       "亲手组装",
       "互补配对"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "membrane",
     "title": "细胞膜",
     "category": "cell",
-    "summary": "用膜结构、流动性与信号交流解释细胞边界。",
+    "summary": "用膜结构、流动性与信号交流解释细胞边界。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_membrane_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "用膜结构、流动性与信号交流解释细胞边界。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "完整与受损细胞膜对照",
+          "膜分子搭建和标记蛋白混合演示",
+          "可溶性信号、直接接触和胞间连丝情境"
+        ],
+        "approach": "先讨论功能，再用实验认识结构，最后检验结构与功能的联系。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/membrane/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 117901,
+        "contentSha256": "fd6489bc33b7628438de42f1ac8908966b92d1f793b97f13c7f7b2f0ea88653e",
+        "sourceFilename": "课堂定位_membrane_v1.1.html",
+        "preview": {
+          "image": "assets/previews/membrane--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/membrane--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞膜 · GPT课堂定位版真实画面",
+          "scene": "边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "fd6489bc33b7628438de42f1ac8908966b92d1f793b97f13c7f7b2f0ea88653e",
+        "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-27",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "完整与受损细胞膜对照",
+              "膜分子搭建和标记蛋白混合演示",
+              "可溶性信号、直接接触和胞间连丝情境"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第3章 · 第1节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -849,30 +1487,111 @@
       "label": "第3章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/membrane--original.webp",
-      "thumbnail": "assets/previews/membrane--original-640.webp",
+      "image": "assets/previews/membrane--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/membrane--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞膜 · 原版 v1.0真实课件画面：边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。",
+      "alt": "细胞膜 · GPT课堂定位版真实画面",
       "scene": "边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "一道边界，怎样做到有进有出？",
     "activities": [
       "证据建模",
       "膜的流动性"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "organelles",
     "title": "细胞器",
     "category": "cell",
-    "summary": "比较细胞器结构，理解细胞内部的分工与协作。",
+    "summary": "比较细胞器结构，理解细胞内部的分工与协作。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_organelles_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "比较细胞器结构，理解细胞内部的分工与协作。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "2D 图鉴逐项观察与结构标注",
+          "膜结构分类归档任务",
+          "结构比较和情境推理练习"
+        ],
+        "approach": "先看结构再讲功能，以分类和比较代替孤立记忆。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/organelles/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 95659,
+        "contentSha256": "61bed3ce0b87602eb6b9a155062e5488dcdd65ecbb44566af88992c6a0607650",
+        "sourceFilename": "课堂定位_organelles_v1.1.html",
+        "preview": {
+          "image": "assets/previews/organelles--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/organelles--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞器 · GPT课堂定位版真实画面",
+          "scene": "微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "61bed3ce0b87602eb6b9a155062e5488dcdd65ecbb44566af88992c6a0607650",
+        "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-27",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "2D 图鉴逐项观察与结构标注",
+              "膜结构分类归档任务",
+              "结构比较和情境推理练习"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第3章 · 第2节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -960,30 +1679,101 @@
       "label": "第3章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/organelles--original.webp",
-      "thumbnail": "assets/previews/organelles--original-640.webp",
+      "image": "assets/previews/organelles--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/organelles--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞器 · 原版 v1.0真实课件画面：微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。",
+      "alt": "细胞器 · GPT课堂定位版真实画面",
       "scene": "微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "看见结构，怎样理解细胞器的分工？",
     "activities": [
       "2D结构观察",
       "分类比较"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "secretion",
     "title": "分泌蛋白",
     "category": "cell",
-    "summary": "从游离起始与携链停靠开始，观察高尔基体糖链修饰、货物分选及囊泡出芽发送。",
+    "summary": "从游离起始与携链停靠开始，观察高尔基体糖链修饰、货物分选及囊泡出芽发送。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "signal-golgi-v1-2-guided-20261203",
+        "label": "1.3",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_secretion_v1.3.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "从游离起始与携链停靠开始，观察高尔基体糖链修饰、货物分选及囊泡出芽发送。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "游离核糖体、mRNA与新生肽链共同移动，停靠内质网后继续合成",
+          "高尔基体修饰糖链与加工前后对照，分选货物并出芽发送",
+          "同步局部放大、100秒可拖动时间轴、四个预测暂停点"
+        ],
+        "approach": "先暂停观察核糖体与新生链的共同位置变化，再比较糖蛋白进出高尔基体的糖链变化，沿出芽与发送确认分泌路线。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/secretion/signal-golgi-v1-2-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 92806,
+        "contentSha256": "90ed1dc68930acab0de6919ec09ec940d6c7efa9a41e5add8414c14eebfc58d9",
+        "sourceFilename": "课堂定位_secretion_v1.3.html",
+        "preview": {
+          "image": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203.webp",
+          "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "分泌蛋白 · GPT课堂定位版真实画面",
+          "scene": "进一步加工与糖链修饰"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "90ed1dc68930acab0de6919ec09ec940d6c7efa9a41e5add8414c14eebfc58d9",
+        "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-11-04",
+            "title": "按课堂建议修订起始合成与高尔基体过程",
+            "changes": [
+              "补充游离核糖体起始合成、信号肽露出及核糖体—新生肽链复合体共同转移到内质网的动态过程。",
+              "停靠转位通道后继续翻译并入腔，局部放大同步跟随移动中的核糖体与新生链。",
+              "以分泌糖蛋白为例，显示高尔基体对糖链的修剪和添加，并提供修饰前后对照。",
+              "补充分选对照货物，联动加工、分选、出芽包装和发出四阶段；已修饰的货物随囊泡进入胞吐阶段。",
+              "时间轴延长为100秒，原有四个预测点随过程调整；保留全局暂停、拖动、科学说明和既有对比度维护。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于膜上旅程·转位分选修订版 v1.2；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第3章 · 第2节"
+      },
       {
         "id": "signal-golgi-v1-2",
         "label": "1.2",
@@ -1201,94 +1991,71 @@
       "label": "第3章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/secretion--signal-golgi-v1-2.webp",
-      "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-640.webp",
+      "image": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203.webp",
+      "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "分泌蛋白v1.2真实课件画面：高尔基体糖链修饰与前后对照",
+      "alt": "分泌蛋白 · GPT课堂定位版真实画面",
       "scene": "进一步加工与糖链修饰",
-      "versionId": "signal-golgi-v1-2"
+      "versionId": "signal-golgi-v1-2-guided-20261203"
     },
     "inquiry": "核糖体怎样携链停靠，高尔基体怎样加工并发送？",
     "activities": [
       "携链转位",
       "加工分选"
     ],
-    "latestVersionId": "signal-golgi-v1-2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。",
-    "preferredVersionId": "signal-golgi-v1-2"
+    "latestVersionId": "signal-golgi-v1-2-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "signal-golgi-v1-2-guided-20261203"
   },
   {
     "id": "nucleus",
     "title": "细胞核的结构和功能",
     "category": "cell",
-    "summary": "用经典实验与结构观察，解释细胞核的功能。",
+    "summary": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
       {
-        "id": "workbuddy",
-        "label": "1.0",
-        "edition": "Kimi课堂版",
-        "file": "workbuddy/3.3细胞核的结构和功能.html",
-        "published": "2026-10-28",
-        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
-        "summary": "用经典实验与结构观察，解释细胞核的功能。",
+        "id": "prometheus-v2-guided-20261203",
+        "label": "2.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_nucleus_v2.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。 新增“下一步怎么操作”的课堂定位提示。",
         "features": [
-          "核移植、横缢、切割、伞藻四类实验",
-          "细胞核模型热点观察",
-          "染色质与染色体转化及练习"
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "核移植的来源追踪、黑白美西螈体色与可选相互对照",
+          "核膜、核孔、核仁、染色质四结构逐一聚焦",
+          "单分子出入核路线；详细证据和口头练习折叠备用"
         ],
-        "approach": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
+        "design": "把完整工程任务压缩为证据—结构—功能三幕，用一幅主图和一句结论建立视觉层级，减少课堂操作负担。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "approach": "先预测再用两次点击完成移核与发育；一次聚焦一个结构，最后用一条分子路线收束核质协作。",
         "changes": [
-          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-          "接入平台导航、打开次数、主题评论与版本记录。",
-          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
         ],
-        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
-        "route": "courses/nucleus/workbuddy/",
-        "platformUpdated": "2026-11-04",
-        "bytes": 64374,
-        "contentSha256": "c60d87635a0dacfdf3f2ad4f38355a7faa4698f1fb26842efe522b5aa36302e1",
-        "sourceFilename": "3.3细胞核的结构和功能.html",
-        "preview": {
-          "image": "assets/previews/nucleus--workbuddy.webp",
-          "thumbnail": "assets/previews/nucleus--workbuddy-640.webp",
-          "width": 1280,
-          "height": 800,
-          "alt": "细胞核的结构和功能 · WorkBuddy 版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
-          "scene": "环节三拆开\"总控室\" —— 3D 细胞核模型"
-        },
-        "sourceModifiedAt": "2026-11-03T08:48:22.052Z",
-        "sourceSha256": "c60d87635a0dacfdf3f2ad4f38355a7faa4698f1fb26842efe522b5aa36302e1",
-        "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
+        "sourceFilename": "课堂定位_nucleus_v2.1.html",
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "99e707c12fa8cd9bd3f1d04586405b4524158221596a5a6a860a217fe0d40bfb",
+        "contentSha256": "99e707c12fa8cd9bd3f1d04586405b4524158221596a5a6a860a217fe0d40bfb",
+        "route": "courses/nucleus/prometheus-v2-guided-20261203/",
+        "platformUpdated": "2026-12-03",
         "releaseHistory": [
           {
-            "date": "2026-10-28",
-            "title": "此版本首次在本站公开 / 归档",
-            "changes": [
-              "公开日期不等于原始创作日期。",
-              "核移植、横缢、切割、伞藻四类实验",
-              "细胞核模型热点观察",
-              "染色质与染色体转化及练习"
-            ]
-          },
-          {
-            "date": null,
-            "title": "既有维护记录（原记录未逐条标注日期）",
-            "changes": [
-              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
-              "接入平台导航、打开次数、主题评论与版本记录。",
-              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
-              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
-            ]
-          },
-          {
             "date": "2026-11-04",
-            "title": "课堂方案名称校正与推荐顺序调整",
+            "title": "v2.0 · 中央金库·课堂精讲版",
             "changes": [
-              "经作者确认，此前网站标为 WorkBuddy 的《3.3细胞核的结构和功能.html》实际为 Kimi 课堂方案，展示名称校正为 Kimi 课堂版。",
-              "将本课堂方案前置推荐；文件、原有入口和统计键保持，原课件内容不改写。"
+              "将四个工程模块收束为三幕；主线不再要求多重审批、积分、通关和证书。",
+              "重绘黑白美西螈个体，实际显示体色而非只用文字标注；区分胚胎细胞核与去核卵细胞来源。",
+              "核移植后先得到重组细胞，再经过发育显示后代体色；新增可选相互移植对照。",
+              "四个核结构逐一聚焦；染色质包装对比单独示意，避免与完整分裂时相混淆。",
+              "将核孔操作简化为 mRNA 出核、蛋白质入核、核 DNA 留核三种一次播放路线。",
+              "三组补充实验、三道口头判断与备课手册按需展开；增加投影专注、暂停和减弱动画支持。",
+              "校准结论范围：核遗传信息与相关性状、核质协作、核仁功能、核孔穿膜计数及不同能量耦联机制。"
             ]
           },
           {
@@ -1297,11 +2064,28 @@
             "changes": [
               "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
             ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
           }
         ],
-        "originalEdition": "WorkBuddy 版",
-        "difference": "Kimi课堂方案：按教材结构与经典实验组织；与完整PBL工程和三幕精讲版并列，按教师指定前置。",
-        "suitableFor": "适合日常课堂主讲，作为教师指定默认方案。",
+        "bytes": 50179,
+        "preview": {
+          "image": "assets/previews/nucleus--prometheus-v2-guided-20261203.webp",
+          "thumbnail": "assets/previews/nucleus--prometheus-v2-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞核的结构和功能 · GPT课堂定位版真实画面",
+          "scene": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。"
+        },
+        "difference": "基于中央金库·课堂精讲版 v2.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
         "comparisonScope": "第3章 · 第3节"
       },
       {
@@ -1437,6 +2221,85 @@
         "difference": "完整PBL工程方案，覆盖多组核功能实验、核孔协议、核仁调校与染色质折叠，探究环节较多。",
         "suitableFor": "适合项目活动、自主探索或分次使用。",
         "comparisonScope": "第3章 · 第3节"
+      },
+      {
+        "id": "workbuddy",
+        "label": "1.0",
+        "edition": "Kimi课堂版",
+        "file": "workbuddy/3.3细胞核的结构和功能.html",
+        "published": "2026-10-28",
+        "dateNote": "本站导入日期；编号用于区分讲授方案，不代表全面替代原版",
+        "summary": "用经典实验与结构观察，解释细胞核的功能。",
+        "features": [
+          "核移植、横缢、切割、伞藻四类实验",
+          "细胞核模型热点观察",
+          "染色质与染色体转化及练习"
+        ],
+        "approach": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
+        "changes": [
+          "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+          "接入平台导航、打开次数、主题评论与版本记录。",
+          "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+          "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+        ],
+        "note": "本版中的闯关、工厂等是教学比喻；动画为简化示意。题目来源和年份请以原始试卷核验为准。",
+        "route": "courses/nucleus/workbuddy/",
+        "platformUpdated": "2026-11-04",
+        "bytes": 64374,
+        "contentSha256": "c60d87635a0dacfdf3f2ad4f38355a7faa4698f1fb26842efe522b5aa36302e1",
+        "sourceFilename": "3.3细胞核的结构和功能.html",
+        "preview": {
+          "image": "assets/previews/nucleus--workbuddy.webp",
+          "thumbnail": "assets/previews/nucleus--workbuddy-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞核的结构和功能 · WorkBuddy 版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
+          "scene": "环节三拆开\"总控室\" —— 3D 细胞核模型"
+        },
+        "sourceModifiedAt": "2026-11-03T08:48:22.052Z",
+        "sourceSha256": "c60d87635a0dacfdf3f2ad4f38355a7faa4698f1fb26842efe522b5aa36302e1",
+        "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "核移植、横缢、切割、伞藻四类实验",
+              "细胞核模型热点观察",
+              "染色质与染色体转化及练习"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "新增 WorkBuddy 讲授方案，保留原版及历史版本。",
+              "接入平台导航、打开次数、主题评论与版本记录。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-04",
+            "title": "课堂方案名称校正与推荐顺序调整",
+            "changes": [
+              "经作者确认，此前网站标为 WorkBuddy 的《3.3细胞核的结构和功能.html》实际为 Kimi 课堂方案，展示名称校正为 Kimi 课堂版。",
+              "将本课堂方案前置推荐；文件、原有入口和统计键保持，原课件内容不改写。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          }
+        ],
+        "originalEdition": "WorkBuddy 版",
+        "difference": "Kimi课堂方案：按教材结构与经典实验组织；与完整PBL工程和三幕精讲版并列，按教师指定前置。",
+        "suitableFor": "适合日常课堂主讲，作为教师指定默认方案。",
+        "comparisonScope": "第3章 · 第3节"
       }
     ],
     "curriculum": {
@@ -1454,30 +2317,30 @@
       "label": "第3章 · 第3节"
     },
     "preview": {
-      "image": "assets/previews/nucleus--workbuddy.webp",
-      "thumbnail": "assets/previews/nucleus--workbuddy-640.webp",
+      "image": "assets/previews/nucleus--prometheus-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/nucleus--prometheus-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞核的结构和功能 · WorkBuddy 版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
-      "scene": "环节三拆开\"总控室\" —— 3D 细胞核模型",
-      "versionId": "workbuddy"
+      "alt": "细胞核的结构和功能 · GPT课堂定位版真实画面",
+      "scene": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。",
+      "versionId": "prometheus-v2-guided-20261203"
     },
     "inquiry": "少一点操作，怎样把细胞核讲清楚？",
     "activities": [
       "体色证据",
       "核质协作"
     ],
-    "latestVersionId": "prometheus-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
-    "preferredVersionId": "workbuddy",
+    "latestVersionId": "prometheus-v2-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "把完整工程任务压缩为证据—结构—功能三幕，用一幅主图和一句结论建立视觉层级，减少课堂操作负担。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "prometheus-v2-guided-20261203",
     "recommendationNote": "按教师指定，Kimi课堂方案前置；另保留中央金库课堂精讲v2.0与工程版v1.0。"
   },
   {
     "id": "passive",
     "title": "被动运输",
     "category": "cell",
-    "summary": "在水分侦探情境中理解渗透与被动运输。",
+    "summary": "沿着「下一步」完成渗透、紫洋葱、跨膜跑道和曲线实验。",
     "versions": [
       {
         "id": "oasis-guided-v1-1",
@@ -1686,7 +2549,8 @@
       "width": 1280,
       "height": 800,
       "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
-      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。",
+      "versionId": "oasis-guided-v1-1"
     },
     "inquiry": "液面不再上升，为什么浓度未必相等？",
     "activities": [
@@ -1694,8 +2558,8 @@
       "对照质询"
     ],
     "latestVersionId": "oasis-guided-v1-1",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
     "preferredVersionId": "oasis-guided-v1-1",
     "recommendationNote": "优先打开 GPT 课堂引导版。旧版可在版本记录中打开。"
   },
@@ -1703,8 +2567,88 @@
     "id": "active",
     "title": "主动运输与胞吞胞吐",
     "category": "cell",
-    "summary": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。",
+    "summary": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "counterflow-v2-guided-20261203",
+        "label": "2.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_active_v2.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "小肠上皮三运输装置与Na⁺梯度联动",
+          "胞吞胞吐、膜蛋白参与及膜面积变化",
+          "氧气与运输曲线、水稻番茄培养液及四维判别"
+        ],
+        "approach": "先区分直接与间接能量耦联，再追踪膜形变；用抑制处理、曲线和水盐相对变化校验判断。",
+        "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "sourceFilename": "课堂定位_active_v2.1.html",
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "ef8f94c4458a73264e77de0c840a9a96e24783d594f7fa4eeb4e9bef0af8d679",
+        "contentSha256": "ef8f94c4458a73264e77de0c840a9a96e24783d594f7fa4eeb4e9bef0af8d679",
+        "route": "courses/active/counterflow-v2-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 138935,
+        "preview": {
+          "image": "assets/previews/active--counterflow-v2-guided-20261203.webp",
+          "thumbnail": "assets/previews/active--counterflow-v2-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "主动运输与胞吞胞吐 · GPT课堂定位版真实画面",
+          "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。"
+        },
+        "releaseHistory": [
+          {
+            "date": "2026-11-02",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "小肠上皮三运输装置与Na⁺梯度联动",
+              "胞吞胞吐、膜蛋白参与及膜面积变化",
+              "氧气与运输曲线、水稻番茄培养液及四维判别"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "同步本机课件，新增独立版本入口、实景封面及设计思路。",
+              "保留原有版本、统计地址及公开反馈通道。",
+              "同步本机最新课堂内容；维持既有统计键和历史入口。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于逆流引擎与囊泡工坊版 v2.0；增加 6 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第4章 · 第2节"
+      },
       {
         "id": "counterflow-v2",
         "label": "2.0",
@@ -1931,30 +2875,111 @@
       "label": "第4章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/active--counterflow-v2.webp",
-      "thumbnail": "assets/previews/active--counterflow-v2-640.webp",
+      "image": "assets/previews/active--counterflow-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/active--counterflow-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "主动运输与胞吞胞吐 · 逆流引擎与囊泡工坊版 v2.0真实课件画面",
+      "alt": "主动运输与胞吞胞吐 · GPT课堂定位版真实画面",
       "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。",
-      "versionId": "counterflow-v2"
+      "versionId": "counterflow-v2-guided-20261203"
     },
     "inquiry": "不直接用ATP，葡萄糖也能逆流进入吗？",
     "activities": [
       "协同转运",
       "囊泡追踪"
     ],
-    "latestVersionId": "workbuddy",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。",
-    "preferredVersionId": "counterflow-v2"
+    "latestVersionId": "counterflow-v2-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "counterflow-v2-guided-20261203"
   },
   {
     "id": "enzyme",
     "title": "降低活化能的酶",
     "category": "cell",
-    "summary": "通过对照实验与能量路径理解酶的催化作用。",
+    "summary": "通过对照实验与能量路径理解酶的催化作用。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_enzyme_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "通过对照实验与能量路径理解酶的催化作用。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "不同条件反应速率比较与活化能路径",
+          "酶和底物结合的逐步演示",
+          "温度、pH 测点记录及复温情境"
+        ],
+        "approach": "从实验现象提出解释，再改变一个条件建立有依据的判断。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/enzyme/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 275311,
+        "contentSha256": "54d3385e51e9c0db6d82dfa3c965114e6ae20a12a390ff10481d94cd45359a0b",
+        "sourceFilename": "课堂定位_enzyme_v1.1.html",
+        "preview": {
+          "image": "assets/previews/enzyme--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/enzyme--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "降低活化能的酶 · GPT课堂定位版真实画面",
+          "scene": "气泡多，不等于答案完整；先选一组，再说出理由。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "54d3385e51e9c0db6d82dfa3c965114e6ae20a12a390ff10481d94cd45359a0b",
+        "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "不同条件反应速率比较与活化能路径",
+              "酶和底物结合的逐步演示",
+              "温度、pH 测点记录及复温情境"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第5章 · 第1节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2112,30 +3137,111 @@
       "label": "第5章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/enzyme--original.webp",
-      "thumbnail": "assets/previews/enzyme--original-640.webp",
+      "image": "assets/previews/enzyme--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/enzyme--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "降低活化能的酶 · 原版 v1.0真实课件画面：气泡多，不等于答案完整；先选一组，再说出理由。",
+      "alt": "降低活化能的酶 · GPT课堂定位版真实画面",
       "scene": "气泡多，不等于答案完整；先选一组，再说出理由。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "同样的反应，为什么快慢不同？",
     "activities": [
       "对照实验",
       "变量探究"
     ],
-    "latestVersionId": "workbuddy",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "atp",
     "title": "ATP",
     "category": "cell",
-    "summary": "辨认结构，追踪反应，解释能量耦联。",
+    "summary": "辨认结构，追踪反应，解释能量耦联。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_atp_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "辨认结构，追踪反应，解释能量耦联。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "腺嘌呤、核糖、磷酸基团分层辨认",
+          "整体水解反应与泵的工作周期对照",
+          "供需条件控制与 ATP 周转计数"
+        ],
+        "approach": "先分清组成，再观察整体反应与做功耦联，最后理解少量库存的快速周转。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/atp/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 254286,
+        "contentSha256": "1c3dc43c78287fd98980379413398c52b0373bc75800aca2bb385eadd871c781",
+        "sourceFilename": "课堂定位_atp_v1.1.html",
+        "preview": {
+          "image": "assets/previews/atp--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/atp--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "ATP · GPT课堂定位版真实画面",
+          "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "1c3dc43c78287fd98980379413398c52b0373bc75800aca2bb385eadd871c781",
+        "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "腺嘌呤、核糖、磷酸基团分层辨认",
+              "整体水解反应与泵的工作周期对照",
+              "供需条件控制与 ATP 周转计数"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第5章 · 第2节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2295,30 +3401,96 @@
       "label": "第5章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/atp--original.webp",
-      "thumbnail": "assets/previews/atp--original-640.webp",
+      "image": "assets/previews/atp--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/atp--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "ATP · 原版 v1.0真实课件画面：细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
+      "alt": "ATP · GPT课堂定位版真实画面",
       "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "细胞怎样支付每一次工作？",
     "activities": [
       "分子拆解",
       "能量耦联"
     ],
-    "latestVersionId": "workbuddy",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "respiration",
     "title": "细胞呼吸",
     "category": "cell",
-    "summary": "有氧呼吸专题追踪碳、氧和 ATP，整节课版本包含酵母菌实验、无氧途径与应用。",
+    "summary": "追踪葡萄糖的碳与吸入的氧，比较三种内膜条件下的耗氧和 ATP 合成。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "aerobic-atlas-v2-guided-20261203",
+        "label": "2.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "lessons/课堂定位_respiration_v2.1.html",
+        "published": "2026-12-03",
+        "platformUpdated": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "追踪葡萄糖的碳与吸入的氧，比较三种内膜条件下的耗氧和 ATP 合成。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "可播放和回拖的有氧呼吸三阶段地图",
+          "¹³C 与 ¹⁸O₂ 去向示意",
+          "耦联、撤氧与质子旁路对照",
+          "人工膜重构的明暗对照"
+        ],
+        "approach": "先预测 O₂ 在哪一阶段被消耗，再追踪原子去向。最后比较撤氧与膜漏质子，解释耗氧和 ATP 产量为何可以分开。",
+        "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "difference": "基于有氧呼吸图谱版 v2.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第5章 · 第3节 · 有氧呼吸专题",
+        "scopeNote": "本课件聚焦有氧呼吸。示踪和干预曲线为课堂模型，人工囊泡图演绎实验逻辑。",
+        "note": "课件中的曲线为教学示意。",
+        "route": "courses/respiration/aerobic-atlas-v2-guided-20261203/",
+        "displayTitle": "有氧呼吸 · 从碳流到质子动力",
+        "bytes": 58601,
+        "contentSha256": "4911c4224459fc5afe4136d233998c847ecc740dc60814d099d5d41917cc90e6",
+        "sourceFilename": "课堂定位_respiration_v2.1.html",
+        "sourceSha256": "4911c4224459fc5afe4136d233998c847ecc740dc60814d099d5d41917cc90e6",
+        "sourceModifiedAt": "2026-12-03",
+        "preview": {
+          "image": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203.webp",
+          "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞呼吸 · GPT课堂定位版真实画面",
+          "scene": "有氧呼吸 · 从碳流到质子动力"
+        },
+        "releaseHistory": [
+          {
+            "date": "2026-11-12",
+            "title": "有氧呼吸图谱版首次上线",
+            "changes": [
+              "增加有氧呼吸三阶段与示踪图",
+              "增加内膜对照和人工膜实验",
+              "提供真实课件封面、版本对比与独立入口"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ]
+      },
       {
         "id": "aerobic-atlas-v2",
         "label": "2.0",
@@ -2530,31 +3702,112 @@
       "label": "第5章 · 第3节"
     },
     "preview": {
-      "image": "assets/previews/respiration--aerobic-atlas-v2.webp",
-      "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-640.webp",
+      "image": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "有氧呼吸图谱 v2.0 的课件实景，展示线粒体剖面与三阶段入口",
+      "alt": "细胞呼吸 · GPT课堂定位版真实画面",
       "scene": "有氧呼吸 · 从碳流到质子动力",
-      "versionId": "aerobic-atlas-v2"
+      "versionId": "aerobic-atlas-v2-guided-20261203"
     },
     "inquiry": "葡萄糖中的能量，去了哪里？",
     "activities": [
       "过程追踪",
       "比较解释"
     ],
-    "latestVersionId": "aerobic-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。",
-    "preferredVersionId": "aerobic-atlas-v2",
+    "latestVersionId": "aerobic-atlas-v2-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "aerobic-atlas-v2-guided-20261203",
     "recommendationNote": "有氧呼吸课时可选图谱版。讲酵母菌实验、无氧呼吸和应用时，可在版本表中选择整节课版本。"
   },
   {
     "id": "photosynthesis",
     "title": "光合作用",
     "category": "cell",
-    "summary": "从一束光出发，解释物质来源与能量转化。",
+    "summary": "从一束光出发，解释物质来源与能量转化。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_photosynthesis_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "从一束光出发，解释物质来源与能量转化。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "叶绿体结构及反应分区观察",
+          "水与二氧化碳的氧标记对照",
+          "改变条件记录温室模拟输出"
+        ],
+        "approach": "通过结构、示踪和变量控制三个角度建立解释，让学生报告观察证据。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/photosynthesis/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 101309,
+        "contentSha256": "6d01ed08300ce7a2692bc76ac1d957262318c50c4f1b5e28ea19493de13b0553",
+        "sourceFilename": "课堂定位_photosynthesis_v1.1.html",
+        "preview": {
+          "image": "assets/previews/photosynthesis--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/photosynthesis--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "光合作用 · GPT课堂定位版真实画面",
+          "scene": "把一束光，变成生长的可能。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "6d01ed08300ce7a2692bc76ac1d957262318c50c4f1b5e28ea19493de13b0553",
+        "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "叶绿体结构及反应分区观察",
+              "水与二氧化碳的氧标记对照",
+              "改变条件记录温室模拟输出"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第5章 · 第4节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2642,30 +3895,111 @@
       "label": "第5章 · 第4节"
     },
     "preview": {
-      "image": "assets/previews/photosynthesis--original.webp",
-      "thumbnail": "assets/previews/photosynthesis--original-640.webp",
+      "image": "assets/previews/photosynthesis--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/photosynthesis--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "光合作用 · 原版 v1.0真实课件画面：把一束光，变成生长的可能。",
+      "alt": "光合作用 · GPT课堂定位版真实画面",
       "scene": "把一束光，变成生长的可能。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "一束光，怎样转化为生长的可能？",
     "activities": [
       "反应建模",
       "条件探究"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "division",
     "title": "细胞的增殖",
     "category": "cell",
-    "summary": "看见分裂过程，核算遗传信息怎样传递。",
+    "summary": "看见分裂过程，核算遗传信息怎样传递。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_division_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "看见分裂过程，核算遗传信息怎样传递。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "细胞周期与植物、动物有丝分裂放映",
+          "DNA 与染色体数量核算",
+          "根尖模拟观察及制片步骤排序"
+        ],
+        "approach": "先看动态过程，再核算数量，最后把显微观察结果讲成证据。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/division/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 121471,
+        "contentSha256": "06716a11c2eaa737b08b6e55f064c6b49c7e3f68f7947ffb20b37ad0604f3807",
+        "sourceFilename": "课堂定位_division_v1.1.html",
+        "preview": {
+          "image": "assets/previews/division--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/division--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞的增殖 · GPT课堂定位版真实画面",
+          "scene": "分裂放映室"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "06716a11c2eaa737b08b6e55f064c6b49c7e3f68f7947ffb20b37ad0604f3807",
+        "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "细胞周期与植物、动物有丝分裂放映",
+              "DNA 与染色体数量核算",
+              "根尖模拟观察及制片步骤排序"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第6章 · 第1节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2753,30 +4087,111 @@
       "label": "第6章 · 第1节"
     },
     "preview": {
-      "image": "assets/previews/division--original.webp",
-      "thumbnail": "assets/previews/division--original-640.webp",
+      "image": "assets/previews/division--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/division--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的增殖 · 原版 v1.0真实课件画面：分裂放映室",
+      "alt": "细胞的增殖 · GPT课堂定位版真实画面",
       "scene": "分裂放映室",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "一次分裂，如何分好两份遗传信息？",
     "activities": [
       "分裂观察",
       "数量推演"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "differentiation",
     "title": "细胞的分化",
     "category": "cell",
-    "summary": "同源细胞为何能承担不同的工作？",
+    "summary": "同源细胞为何能承担不同的工作？ 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_differentiation_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "同源细胞为何能承担不同的工作？ 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "细胞职责匹配与分裂分化比较",
+          "DNA、RNA、蛋白质证据链排序",
+          "细胞培养、核移植和干细胞情境"
+        ],
+        "approach": "从相同起点提出疑问，以表达差异解释分工，再讨论发育潜能。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/differentiation/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 117557,
+        "contentSha256": "18bc4afd04be05641274f1c313484b17dbe90094362f3f601f6f3661a4f33be3",
+        "sourceFilename": "课堂定位_differentiation_v1.1.html",
+        "preview": {
+          "image": "assets/previews/differentiation--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/differentiation--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞的分化 · GPT课堂定位版真实画面",
+          "scene": "同源。异职。；从相同的起点，走向不同的分工。"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "18bc4afd04be05641274f1c313484b17dbe90094362f3f601f6f3661a4f33be3",
+        "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "细胞职责匹配与分裂分化比较",
+              "DNA、RNA、蛋白质证据链排序",
+              "细胞培养、核移植和干细胞情境"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第6章 · 第2节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2864,30 +4279,111 @@
       "label": "第6章 · 第2节"
     },
     "preview": {
-      "image": "assets/previews/differentiation--original.webp",
-      "thumbnail": "assets/previews/differentiation--original-640.webp",
+      "image": "assets/previews/differentiation--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/differentiation--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的分化 · 原版 v1.0真实课件画面：同源。异职。；从相同的起点，走向不同的分工。",
+      "alt": "细胞的分化 · GPT课堂定位版真实画面",
       "scene": "同源。异职。；从相同的起点，走向不同的分工。",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "相同的起点，为什么走向不同分工？",
     "activities": [
       "表达比较",
       "证据推理"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "aging",
     "title": "细胞的衰老和死亡",
     "category": "cell",
-    "summary": "观察衰老线索，辨析不同的死亡与回收过程。",
+    "summary": "观察衰老线索，辨析不同的死亡与回收过程。 新增“下一步怎么操作”的课堂定位提示。",
     "versions": [
+      {
+        "id": "original-guided-20261203",
+        "label": "1.1",
+        "edition": "GPT · 课堂定位版",
+        "file": "课堂定位_aging_v1.1.html",
+        "published": "2026-12-03",
+        "dateNote": "在原 GPT 方案基础上增加操作指引；科学内容沿用原版。",
+        "summary": "观察衰老线索，辨析不同的死亡与回收过程。 新增“下一步怎么操作”的课堂定位提示。",
+        "features": [
+          "逐步操作与观察目标提示",
+          "定位真实按钮、滑块及视图",
+          "指引可收起、可跳步",
+          "衰老特征及端粒、损伤解释情境",
+          "细胞凋亡与坏死的对照动画",
+          "自噬回收追踪、学生听证与简报"
+        ],
+        "approach": "从观察到解释，要求学生区分现象、推断和结论适用范围。",
+        "changes": [
+          "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+          "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+          "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+        ],
+        "route": "courses/aging/original-guided-20261203/",
+        "platformUpdated": "2026-12-03",
+        "bytes": 106159,
+        "contentSha256": "bc5e1c51dd73b9526ba4afacaa7c133e996cfb17f630f2aa3b7be762a41463ff",
+        "sourceFilename": "课堂定位_aging_v1.1.html",
+        "preview": {
+          "image": "assets/previews/aging--original-guided-20261203.webp",
+          "thumbnail": "assets/previews/aging--original-guided-20261203-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "细胞的衰老和死亡 · GPT课堂定位版真实画面",
+          "scene": "变老，留下了哪些线索？"
+        },
+        "sourceModifiedAt": "2026-12-03",
+        "sourceSha256": "bc5e1c51dd73b9526ba4afacaa7c133e996cfb17f630f2aa3b7be762a41463ff",
+        "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。 用“当前动作—观察目标—定位入口”降低操作负担。",
+        "releaseHistory": [
+          {
+            "date": "2026-10-28",
+            "title": "此版本首次在本站公开 / 归档",
+            "changes": [
+              "公开日期不等于原始创作日期。",
+              "衰老特征及端粒、损伤解释情境",
+              "细胞凋亡与坏死的对照动画",
+              "自噬回收追踪、学生听证与简报"
+            ]
+          },
+          {
+            "date": null,
+            "title": "既有维护记录（原记录未逐条标注日期）",
+            "changes": [
+              "独立课件归档上线。",
+              "本次增加返回入口、分版统计和评论入口，未重写原有课堂流程。",
+              "同步本机当前课堂内容及姓名奖状，保留原版本统计键。",
+              "修复旧奖状脚本的结束标签转义，恢复奖状与网站返回导航。",
+              "改善浅色/深色面板、动态图内标签、按钮与表单文字对比度；原有实验、评分、版本路径及统计标识保持。"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "title": "网站版本说明完善",
+            "changes": [
+              "新增版本区别、设计思路、课堂用法的并列对比；保留课件内容与原入口。"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "title": "课堂操作定位版",
+            "changes": [
+              "新增可收起的课堂操作指引：分步说明操作与观察目标。",
+              "定位按钮可打开对应视图、滚动并用金框标出真实控件；不代做实验或答题。",
+              "支持上一步、下一步和重看；本次保留原科学模型、题目及旧版本。"
+            ]
+          }
+        ],
+        "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+        "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。",
+        "comparisonScope": "第6章 · 第3节"
+      },
       {
         "id": "original",
         "label": "1.0",
@@ -2975,23 +4471,23 @@
       "label": "第6章 · 第3节"
     },
     "preview": {
-      "image": "assets/previews/aging--original.webp",
-      "thumbnail": "assets/previews/aging--original-640.webp",
+      "image": "assets/previews/aging--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/aging--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的衰老和死亡 · 原版 v1.0真实课件画面：变老，留下了哪些线索？",
+      "alt": "细胞的衰老和死亡 · GPT课堂定位版真实画面",
       "scene": "变老，留下了哪些线索？",
-      "versionId": "original"
+      "versionId": "original-guided-20261203"
     },
     "inquiry": "细胞的老去，留下了哪些线索？",
     "activities": [
       "线索观察",
       "概念辨析"
     ],
-    "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
-    "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。",
-    "preferredVersionId": "original"
+    "latestVersionId": "original-guided-20261203",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
+    "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "preferredVersionId": "original-guided-20261203"
   },
   {
     "id": "mendel",
@@ -3104,7 +4600,7 @@
       "杂交验证"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "让杂交结果与假说检验相互迭代，先做预测再用子代数据判断。",
     "preferredVersionId": "original"
   },
@@ -3211,7 +4707,7 @@
       "数量联动"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先看行为再核算数量，结合细胞类型与题设条件推断配子来源，最后检验推理边界。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -3322,7 +4818,7 @@
       "比较假说"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "围绕果蝇杂交设计与竞争假说，使定位结论来自可比较的证据。",
     "preferredVersionId": "original"
   },
@@ -3429,7 +4925,7 @@
       "系谱破案"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "沿辨显隐、定位置、标基因、算概率推进，让每次定位都有条件支持。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -3609,7 +5105,7 @@
       "证据接力"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "以证据发布会组织角色讨论，要求每次结论都对应具体实验。",
     "preferredVersionId": "original"
   },
@@ -3783,7 +5279,7 @@
       "比例计算"
     ],
     "latestVersionId": "blueprint-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "让学生先搭建并找错，再用结构证据检验模型，最后推导碱基比例。",
     "preferredVersionId": "blueprint-v2"
   },
@@ -3892,7 +5388,7 @@
       "用证据判断"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先预测三种复制模型的结果，再用条带与配对检验解释。",
     "preferredVersionId": "original"
   },
@@ -4133,7 +5629,7 @@
       "信息解码"
     ],
     "latestVersionId": "bio-synth-v3",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先检验片段功能，再区分概念层次和序列信息；不同版本提供不同的功能验证与比对任务。",
     "preferredVersionId": "bio-synth-v3"
   },
@@ -4242,7 +5738,7 @@
       "翻译调度"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先解决信息如何传出，再动手配对转录和翻译，用突变沙盒检验序列与产物的联系。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -4416,7 +5912,7 @@
       "环境探究"
     ],
     "latestVersionId": "symphony-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "从可观察表型出发，追踪表达、蛋白质和环境条件；不同版本以温敏性状或多案例画卷展开。",
     "preferredVersionId": "symphony-v2"
   },
@@ -4726,7 +6222,7 @@
       "变异辨析"
     ],
     "latestVersionId": "swiss-v2-1",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先比较分子与组合层面的变化，再要求学生明确新等位基因与新组合的区别；历史单项版可分课使用。",
     "preferredVersionId": "swiss-v2-1"
   },
@@ -4835,7 +6331,7 @@
       "育种推演"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先建立染色体组概念，再追踪发育起点、倍性变化和结构片段去向，用对照解释育种与实验结果。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -5009,7 +6505,7 @@
       "调查设计"
     ],
     "latestVersionId": "nordic-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "以调查目标和病例证据决定方法，区分筛查、诊断与遗传风险，不把课堂模型当成实际临床建议。",
     "preferredVersionId": "nordic-v2"
   },
@@ -5128,7 +6624,7 @@
       "自然选择"
     ],
     "latestVersionId": "interactive-v1-0",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先比较处理前后证据，再追踪基因频率与生殖隔离；本版重点覆盖自然选择、种群变化及协同进化，证据主题以导入为主。",
     "preferredVersionId": "interactive-v1-0"
   },
@@ -5293,7 +6789,7 @@
       "label": "第1章 · 第1节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "从血管壁的交换切面走到内环境成分分类，再用外液条件变化检验水流方向。",
     "inquiry": "一滴水离开血管后，会走哪条路？",
     "activities": [
@@ -5473,7 +6969,7 @@
       "label": "第1章 · 第2节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "把稳态拆成扰动、响应与恢复，再用同量加酸和器官交换图检查这个解释。",
     "inquiry": "为什么稳定的内环境仍然会波动？",
     "activities": [
@@ -5568,7 +7064,7 @@
         ]
       }
     ],
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "recommendationNote": "本版单独讲第 1 节。需要合讲第 1—2 节，可打开下方的 NEURALINK 综合模拟版。",
     "preferredVersionId": "cell-atlas-v2",
     "latestVersionId": "cell-atlas-v2",
@@ -5841,7 +7337,7 @@
       "label": "第2章 · 第2节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "以同一反射通路做刺激和阻断对照，再让铃声和食物的配对次数成为推理线索。",
     "inquiry": "肌肉收缩了，就一定发生了反射吗？",
     "activities": [
@@ -6024,7 +7520,7 @@
       "label": "第2章 · 第3节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "从膜电位的离子基础出发，依次比较双电极读数与跨突触的单向传递。",
     "inquiry": "电信号怎样从膜的一点传到下一个细胞？",
     "activities": [
@@ -6207,7 +7703,7 @@
       "label": "第2章 · 第4节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "先比较皮层代表区，再把相同刺激放入不同排尿回路，以损伤结果判断调节层级。",
     "inquiry": "低级反射保留，为什么仍可能失去有意识的控制？",
     "activities": [
@@ -6390,7 +7886,7 @@
       "label": "第2章 · 第5节"
     },
     "latestVersionId": "cell-atlas-v2",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "用能力测试定位受损功能，再用重复、干扰与记忆结果辨析不同阶段。",
     "inquiry": "看得见、说得出和读得懂，是同一项能力吗？",
     "activities": [
@@ -6620,7 +8116,7 @@
       "scene": "盐酸能直接让胰腺分泌吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "hormone-regulation",
@@ -6835,7 +8331,7 @@
       "scene": "缺碘时，为什么 TSH 可能升高？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "neuro-humoral",
@@ -6989,7 +8485,7 @@
       "scene": "缺水后，尿量为何可能下降？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "immune-system",
@@ -7206,7 +8702,7 @@
       "scene": "细胞在哪里成熟，在哪里遇到抗原？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "specific-immunity",
@@ -7411,7 +8907,7 @@
       "scene": "胞外抗原与受感染细胞，处理对象一样吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "immune-disorders",
@@ -7616,7 +9112,7 @@
       "scene": "初次接触为何可以没有明显症状？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "immunity-applications",
@@ -7821,7 +9317,7 @@
       "scene": "主动免疫与被动免疫，哪种来得快？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "auxin",
@@ -7972,7 +9468,7 @@
       "scene": "看见光的是尖端，还是伸长区？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "other-plant-hormones",
@@ -8123,7 +9619,7 @@
       "scene": "GA 与 ABA 怎样影响萌发方向？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "plant-regulators",
@@ -8328,7 +9824,7 @@
       "scene": "剂量多一点，效果一定好吗？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "plant-environment",
@@ -8479,7 +9975,7 @@
       "scene": "末次照光能否翻转萌发响应？",
       "versionId": "cell-atlas-v2"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "population",
@@ -8596,7 +10092,7 @@
       "数量建模"
     ],
     "latestVersionId": "original",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "将调查方法变为采样任务，用样本推断种群并检查适用条件。",
     "preferredVersionId": "original"
   },
@@ -8692,7 +10188,7 @@
       "scene": "从数量变化来源到样方、标记重捕和非捕获调查，练习用样本认识种群。",
       "versionId": "quantitative-atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "population-growth",
@@ -8786,7 +10282,7 @@
       "scene": "区分数量、增长比例和增长速率，联动λ、管理模型与酵母计数。",
       "versionId": "dynamics-atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "population-factors",
@@ -8886,7 +10382,7 @@
     ],
     "latestVersionId": "quantitative-atlas-v1",
     "preferredVersionId": "quantitative-atlas-v1",
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。",
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。",
     "design": "以四个可回看的问题驱动学术机制图和统计图；把数据、模型、解释与证据边界放在一起，减少零碎操作。"
   },
   {
@@ -8981,7 +10477,7 @@
       "scene": "区分群落的物种组成、种间关系和空间结构。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "community-types-succession",
@@ -9079,7 +10575,7 @@
       "scene": "把不同气候下的群落类型与同一地点随时间发生的演替分开。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-structure",
@@ -9173,7 +10669,7 @@
       "scene": "沿食物网追踪营养关系，辨认生态系统各组成成分。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-energy",
@@ -9267,7 +10763,7 @@
       "scene": "追踪摄入、同化、呼吸及传递，区分现存量和能量通量。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-material-cycle",
@@ -9361,7 +10857,7 @@
       "scene": "把碳循环、生物富集和分解对照实验放在同一节课中比较。",
       "versionId": "workbuddy-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-information",
@@ -9455,7 +10951,7 @@
       "scene": "从蜂舞、种子萌发和植物挥发物比较生态信息。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecosystem-stability",
@@ -9549,7 +11045,7 @@
       "scene": "以扰动响应比较抵抗力、恢复力及系统的调节限度。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "human-environment-impact",
@@ -9643,7 +11139,7 @@
       "scene": "从生态需求和再生供给认识人类活动的环境影响。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "biodiversity-conservation",
@@ -9737,7 +11233,7 @@
       "scene": "联系多样性层次、生态价值和栖息地保护。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "ecological-engineering",
@@ -9831,7 +11327,7 @@
       "scene": "用循环农业、人工湿地和矿区修复理解生态工程。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "traditional-fermentation",
@@ -9925,7 +11421,7 @@
       "scene": "从果酒果醋到泡菜、腐乳，比较微生物及其发酵条件。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "microbial-culture",
@@ -10019,7 +11515,7 @@
       "scene": "把无菌操作、纯培养、计数和筛选的证据连起来。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "industrial-fermentation",
@@ -10113,7 +11609,7 @@
       "scene": "沿工业发酵流程观察供氧、移热和产品分离。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "plant-cell-engineering",
@@ -10207,7 +11703,7 @@
       "scene": "追踪离体再生、原生质体融合和植物细胞工程应用。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "animal-cell-engineering",
@@ -10301,7 +11797,7 @@
       "scene": "比较动物细胞培养、干细胞、杂交瘤和核移植的不同终点。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "embryo-engineering",
@@ -10395,7 +11891,7 @@
       "scene": "从配子与受精开始，追踪早期胚胎、移植与分割。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "recombinant-dna-tools",
@@ -10489,7 +11985,7 @@
       "scene": "辨认限制酶、连接酶和载体在重组 DNA 技术中的分工。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "gene-engineering-procedure",
@@ -10583,7 +12079,7 @@
       "scene": "追踪目的基因获取、表达载体构建、导入及检测。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "gene-engineering-applications",
@@ -10677,7 +12173,7 @@
       "scene": "比较作物、动物、医药和食品中的基因工程应用与验证。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "protein-engineering",
@@ -10771,7 +12267,7 @@
       "scene": "通过编码、胰岛素和溶菌酶案例理解蛋白质工程的设计与验证。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "gm-product-safety",
@@ -10865,7 +12361,7 @@
       "scene": "把转基因产品的评估落实到用途、对照、暴露与证据。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "reproductive-cloning",
@@ -10959,7 +12455,7 @@
       "scene": "追踪多莉的来源和实验分母，区分动物克隆与干细胞研究的终点。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   },
   {
     "id": "biological-weapons-ban",
@@ -11053,6 +12549,6 @@
       "scene": "从历史调查和公共卫生响应理解生物武器禁制及和平利用。",
       "versionId": "atlas-v1"
     },
-    "latestPolicy": "默认入口优先 GPT 方案；WorkBuddy 方案后置，全部历史版本保留。"
+    "latestPolicy": "默认优先 GPT 方案；Kimi 与 WorkBuddy 后置，全部历史版本保留。"
   }
 ]

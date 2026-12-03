@@ -25,3 +25,6 @@ document.querySelectorAll('[data-github-star]').forEach(a=>{a.href='https://gith
 
 const c=window.BIOCOURSE_COMMUNITY;if(c&&$('#groupQR')){const img=$('#groupQR'),large=$('#largeQR'),btn=$('#zoomQR'),expiry=$('#qrExpired');$('#groupName').textContent=c.name;$('#qrValidity').textContent=c.validityText;img.src=large.src=new URL(c.image+'?v='+encodeURIComponent(c.version),root).href;img.alt=large.alt=c.name+'微信群二维码';function expire(){if(Date.now()>=Date.parse(c.expiresAt)){img.hidden=true;btn.hidden=true;expiry.hidden=false;expiry.textContent='群二维码已到标注有效期，等待作者更新。欢迎在留言区提醒。';if($('#qrDialog').open)$('#qrDialog').close()}}expire();setInterval(expire,60000);img.addEventListener('error',()=>{img.hidden=true;btn.hidden=true;expiry.hidden=false;expiry.textContent='二维码暂时无法显示，请稍后刷新。'});btn.addEventListener('click',()=>$('#qrDialog').showModal());}
 })();
+
+// Bring the embedded lesson into view only when its own guide requests it.
+window.addEventListener("message",event=>{const frame=document.getElementById("lessonFrame");if(event.origin!==location.origin||!frame||event.source!==frame.contentWindow||event.data?.type!=="biocourse-guide-locate")return;const rect=frame.getBoundingClientRect();if(rect.top<0||rect.top>innerHeight*.35)frame.scrollIntoView({behavior:"smooth",block:"start"});});
