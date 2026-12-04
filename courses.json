@@ -2593,7 +2593,7 @@
   },
   {
     "file": "lessons/membrane-transport-3d.html",
-    "title": "主动运输与胞吞胞吐 3D 膜运输实验室 3.0",
+    "title": "主动运输与胞吞胞吐 3D 膜运输实验室 3.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/active--membrane-transport-3d.webp",
@@ -2606,7 +2606,7 @@
     "latest": true,
     "route": "courses/active/membrane-transport-3d/",
     "design": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
-    "difference": "新增可旋转的三维膜模型、切面视图、共用进度条及 ATP 对照。",
+    "difference": "重绘磷脂双分子层与膜蛋白，加入电镜暗—亮—暗视图，三种运输共用膜结构。",
     "suitableFor": "适合高一新授、投屏逐步讲解与课后自主回看。"
   }
 ]

@@ -2567,20 +2567,21 @@
     "id": "active",
     "title": "主动运输与胞吞胞吐",
     "category": "cell",
-    "summary": "转动三维膜模型，单步观察钠钾泵、胞吞和胞吐。",
+    "summary": "旋转磷脂双分子层，切换分子剖面或电镜三线，观察钠钾泵、胞吞和胞吐。",
     "versions": [
       {
         "id": "membrane-transport-3d",
         "edition": "3D 膜运输实验室",
-        "label": "3.0",
+        "label": "3.1",
         "file": "lessons/membrane-transport-3d.html",
         "published": "2026-12-03",
         "dateNote": "首次公开此三维讲授版本。",
-        "summary": "转动三维膜模型，单步观察钠钾泵、胞吞和胞吐。",
+        "summary": "旋转磷脂双分子层，切换分子剖面或电镜三线，观察钠钾泵、胞吞和胞吐。",
         "features": [
           "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
           "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
-          "可旋转模型、正视切面和三道课堂练习"
+          "可旋转模型、正视切面和三道课堂练习",
+          "分子剖面与电镜三线视图"
         ],
         "approach": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
         "design": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
@@ -2590,15 +2591,16 @@
         "changes": [
           "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
           "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
-          "可旋转模型、正视切面和三道课堂练习"
+          "可旋转模型、正视切面和三道课堂练习",
+          "重绘磷脂双分子层与膜蛋白，加入电镜暗—亮—暗视图，三种运输共用膜结构。"
         ],
         "sourceFilename": "membrane-transport-3d.html",
-        "sourceModifiedAt": "2026-12-03",
-        "sourceSha256": "ad03ee7f6215e4644a9203f39c6d7db8e494a460df19f54391d27c35702cfb21",
-        "contentSha256": "ad03ee7f6215e4644a9203f39c6d7db8e494a460df19f54391d27c35702cfb21",
+        "sourceModifiedAt": "2026-12-04",
+        "sourceSha256": "866772891289a654a032a0512112dd27e5feb4d884cfc8cf7727855e0a56ed18",
+        "contentSha256": "866772891289a654a032a0512112dd27e5feb4d884cfc8cf7727855e0a56ed18",
         "route": "courses/active/membrane-transport-3d/",
-        "platformUpdated": "2026-12-03",
-        "bytes": 22551,
+        "platformUpdated": "2026-12-04",
+        "bytes": 26507,
         "preview": {
           "image": "assets/previews/active--membrane-transport-3d.webp",
           "thumbnail": "assets/previews/active--membrane-transport-3d-640.webp",
@@ -2615,6 +2617,13 @@
               "钠钾泵 3 Na⁺ 出、2 K⁺ 入的循环与 ATP 对照",
               "胞吞膜窝缩颈、囊泡分离和胞吐融合孔",
               "可旋转模型、正视切面和三道课堂练习"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "title": "重绘三维磷脂双分子层",
+            "changes": [
+              "重绘磷脂双分子层与膜蛋白，加入电镜暗—亮—暗视图，三种运输共用膜结构。"
             ]
           }
         ]
