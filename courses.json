@@ -217,20 +217,20 @@
   },
   {
     "file": "workbuddy/3.3细胞核的结构和功能.html",
-    "title": "细胞核的结构和功能 Kimi课堂版 1.0",
+    "title": "细胞核的结构和功能 经典实验课堂版 1.0",
     "category": "cell",
     "preview": {
       "image": "assets/previews/nucleus--workbuddy.webp",
       "thumbnail": "assets/previews/nucleus--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞核的结构和功能 · WorkBuddy 版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
+      "alt": "细胞核的结构和功能 · 经典实验课堂版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
       "scene": "环节三拆开\"总控室\" —— 3D 细胞核模型"
     },
     "latest": false,
     "route": "courses/nucleus/workbuddy/",
     "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
-    "difference": "Kimi课堂方案：按教材结构与经典实验组织；与完整PBL工程和三幕精讲版并列，按教师指定前置。",
+    "difference": "按教材结构与经典实验组织，与完整 PBL 工程和三幕精讲版并列。",
     "suitableFor": "适合日常课堂主讲，作为教师指定默认方案。"
   },
   {
@@ -271,7 +271,7 @@
   },
   {
     "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
-    "title": "被动运输 GPT · 绿洲仿生膜课堂引导版 v1.1",
+    "title": "被动运输 绿洲仿生膜课堂引导版 v1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/passive--oasis-v1.webp",
@@ -307,14 +307,14 @@
   },
   {
     "file": "workbuddy/4.1被动运输.html",
-    "title": "被动运输 WorkBuddy 版 1.0",
+    "title": "被动运输 渗透实验版 1.0",
     "category": "cell",
     "preview": {
       "image": "assets/previews/passive--workbuddy.webp",
       "thumbnail": "assets/previews/passive--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "被动运输 · WorkBuddy 版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
+      "alt": "被动运输 · 渗透实验版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
       "scene": "🧅 植物细胞的质壁分离与复原"
     },
     "latest": false,
@@ -325,14 +325,14 @@
   },
   {
     "file": "workbuddy/4.2主动运输与胞吞胞吐.html",
-    "title": "主动运输与胞吞胞吐 WorkBuddy 版 2.0",
+    "title": "主动运输与胞吞胞吐 钠钾泵与囊泡演示版 2.0",
     "category": "cell",
     "preview": {
       "image": "assets/previews/active--workbuddy.webp",
       "thumbnail": "assets/previews/active--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "主动运输与胞吞胞吐 · WorkBuddy 版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
+      "alt": "主动运输与胞吞胞吐 · 钠钾泵与囊泡演示版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
       "scene": "🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）"
     },
     "latest": false,
@@ -379,14 +379,14 @@
   },
   {
     "file": "workbuddy/5.1降低化学反应的活化能.html",
-    "title": "降低活化能的酶 WorkBuddy 版 2.0",
+    "title": "降低活化能的酶 过氧化氢实验版 2.0",
     "category": "cell",
     "preview": {
       "image": "assets/previews/enzyme--workbuddy.webp",
       "thumbnail": "assets/previews/enzyme--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "降低活化能的酶 · WorkBuddy 版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
+      "alt": "降低活化能的酶 · 过氧化氢实验版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
       "scene": "🧪 比较过氧化氢在不同条件下的分解"
     },
     "latest": false,
@@ -415,14 +415,14 @@
   },
   {
     "file": "workbuddy/5.2细胞的能量货币ATP.html",
-    "title": "ATP WorkBuddy 版 2.0.1",
+    "title": "ATP 细胞银行情境版 2.0.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/atp--workbuddy.webp",
       "thumbnail": "assets/previews/atp--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "ATP · WorkBuddy 版 v2.0.1真实课件画面：🔬 拆开 ATP：一枚\"现金\"的内部构造",
+      "alt": "ATP · 细胞银行情境版 v2.0.1真实课件画面：🔬 拆开 ATP：一枚\"现金\"的内部构造",
       "scene": "🔬 拆开 ATP：一枚\"现金\"的内部构造"
     },
     "latest": false,
@@ -469,14 +469,14 @@
   },
   {
     "file": "workbuddy/5.3细胞呼吸的原理和应用.html",
-    "title": "细胞呼吸 WorkBuddy 版 2.0",
+    "title": "细胞呼吸 酵母菌实验版 2.0",
     "category": "cell",
     "preview": {
       "image": "assets/previews/respiration--workbuddy.webp",
       "thumbnail": "assets/previews/respiration--workbuddy-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞呼吸 · WorkBuddy 版 v2.0真实课件画面：参观主车间：有氧呼吸三阶段",
+      "alt": "细胞呼吸 · 酵母菌实验版 v2.0真实课件画面：参观主车间：有氧呼吸三阶段",
       "scene": "参观主车间：有氧呼吸三阶段"
     },
     "latest": false,
@@ -1909,14 +1909,14 @@
   },
   {
     "file": "lessons/选择性必修2_03-03_生态系统的物质循环_WorkBuddy版.html",
-    "title": "生态系统的物质循环 WorkBuddy · 碳循环与生物富集 1.0",
+    "title": "生态系统的物质循环 碳循环与生物富集 1.0",
     "category": "eco",
     "preview": {
       "image": "assets/previews/ecosystem-material-cycle--workbuddy-v1.webp",
       "thumbnail": "assets/previews/ecosystem-material-cycle--workbuddy-v1-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "生态系统的物质循环 · WorkBuddy · 碳循环与生物富集真实课件画面",
+      "alt": "生态系统的物质循环 · 碳循环与生物富集真实课件画面",
       "scene": "把碳循环、生物富集和分解对照实验放在同一节课中比较。"
     },
     "latest": true,
@@ -2251,14 +2251,14 @@
   },
   {
     "file": "lessons/课堂定位_cell-basics_v1.1.html",
-    "title": "细胞是生命活动的基本单位 GPT · 课堂定位版 1.1",
+    "title": "细胞是生命活动的基本单位 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/cell-basics--interactive-v1-0-guided-20261203.webp",
       "thumbnail": "assets/previews/cell-basics--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞是生命活动的基本单位 · GPT课堂定位版真实画面",
+      "alt": "细胞是生命活动的基本单位 · 课堂定位版真实画面",
       "scene": "让证据，覆盖一张错误的手稿。"
     },
     "latest": true,
@@ -2269,14 +2269,14 @@
   },
   {
     "file": "lessons/课堂定位_cell-diversity_v1.1.html",
-    "title": "细胞的多样性和统一性 GPT · 课堂定位版 1.1",
+    "title": "细胞的多样性和统一性 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203.webp",
       "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的多样性和统一性 · GPT课堂定位版真实画面",
+      "alt": "细胞的多样性和统一性 · 课堂定位版真实画面",
       "scene": "你的手向左，物像往哪走？"
     },
     "latest": true,
@@ -2287,14 +2287,14 @@
   },
   {
     "file": "lessons/课堂定位_elements_v1.1.html",
-    "title": "细胞中的元素和化合物 GPT · 课堂定位版 1.1",
+    "title": "细胞中的元素和化合物 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/elements--interactive-v1-0-guided-20261203.webp",
       "thumbnail": "assets/previews/elements--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的元素和化合物 · GPT课堂定位版真实画面",
+      "alt": "细胞中的元素和化合物 · 课堂定位版真实画面",
       "scene": "拿走的是水，为什么元素会换座？"
     },
     "latest": true,
@@ -2305,14 +2305,14 @@
   },
   {
     "file": "lessons/课堂定位_inorganics_v1.1.html",
-    "title": "细胞中的无机物 GPT · 课堂定位版 1.1",
+    "title": "细胞中的无机物 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/inorganics--interactive-v1-0-guided-20261203.webp",
       "thumbnail": "assets/previews/inorganics--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的无机物 · GPT课堂定位版真实画面",
+      "alt": "细胞中的无机物 · 课堂定位版真实画面",
       "scene": "水的“引力魔术”，先从正负两端开始。"
     },
     "latest": true,
@@ -2323,14 +2323,14 @@
   },
   {
     "file": "lessons/课堂定位_carbohydrate-lipid_v1.1.html",
-    "title": "细胞中的糖类和脂质 GPT · 课堂定位版 1.1",
+    "title": "细胞中的糖类和脂质 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203.webp",
       "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞中的糖类和脂质 · GPT课堂定位版真实画面",
+      "alt": "细胞中的糖类和脂质 · 课堂定位版真实画面",
       "scene": "糖类，不只是“甜甜的一块”。"
     },
     "latest": true,
@@ -2341,14 +2341,14 @@
   },
   {
     "file": "课堂定位_protein_v1.1.html",
-    "title": "蛋白质 GPT · 课堂定位版 1.1",
+    "title": "蛋白质 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/protein--original-guided-20261203.webp",
       "thumbnail": "assets/previews/protein--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "蛋白质 · GPT课堂定位版真实画面",
+      "alt": "蛋白质 · 课堂定位版真实画面",
       "scene": "蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。"
     },
     "latest": true,
@@ -2359,14 +2359,14 @@
   },
   {
     "file": "课堂定位_nucleic_v1.1.html",
-    "title": "核酸 GPT · 课堂定位版 1.1",
+    "title": "核酸 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/nucleic--original-guided-20261203.webp",
       "thumbnail": "assets/previews/nucleic--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "核酸 · GPT课堂定位版真实画面",
+      "alt": "核酸 · 课堂定位版真实画面",
       "scene": "从平面，走向双螺旋"
     },
     "latest": true,
@@ -2377,14 +2377,14 @@
   },
   {
     "file": "课堂定位_membrane_v1.1.html",
-    "title": "细胞膜 GPT · 课堂定位版 1.1",
+    "title": "细胞膜 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/membrane--original-guided-20261203.webp",
       "thumbnail": "assets/previews/membrane--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞膜 · GPT课堂定位版真实画面",
+      "alt": "细胞膜 · 课堂定位版真实画面",
       "scene": "边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。"
     },
     "latest": true,
@@ -2395,14 +2395,14 @@
   },
   {
     "file": "课堂定位_organelles_v1.1.html",
-    "title": "细胞器 GPT · 课堂定位版 1.1",
+    "title": "细胞器 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/organelles--original-guided-20261203.webp",
       "thumbnail": "assets/previews/organelles--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞器 · GPT课堂定位版真实画面",
+      "alt": "细胞器 · 课堂定位版真实画面",
       "scene": "微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。"
     },
     "latest": true,
@@ -2413,14 +2413,14 @@
   },
   {
     "file": "lessons/课堂定位_secretion_v1.3.html",
-    "title": "分泌蛋白 GPT · 课堂定位版 1.3",
+    "title": "分泌蛋白 课堂定位版 1.3",
     "category": "cell",
     "preview": {
       "image": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203.webp",
       "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "分泌蛋白 · GPT课堂定位版真实画面",
+      "alt": "分泌蛋白 · 课堂定位版真实画面",
       "scene": "进一步加工与糖链修饰"
     },
     "latest": true,
@@ -2431,14 +2431,14 @@
   },
   {
     "file": "lessons/课堂定位_nucleus_v2.1.html",
-    "title": "细胞核的结构和功能 GPT · 课堂定位版 2.1",
+    "title": "细胞核的结构和功能 课堂定位版 2.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/nucleus--prometheus-v2-guided-20261203.webp",
       "thumbnail": "assets/previews/nucleus--prometheus-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞核的结构和功能 · GPT课堂定位版真实画面",
+      "alt": "细胞核的结构和功能 · 课堂定位版真实画面",
       "scene": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。"
     },
     "latest": true,
@@ -2449,14 +2449,14 @@
   },
   {
     "file": "lessons/课堂定位_active_v2.1.html",
-    "title": "主动运输与胞吞胞吐 GPT · 课堂定位版 2.1",
+    "title": "主动运输与胞吞胞吐 课堂定位版 2.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/active--counterflow-v2-guided-20261203.webp",
       "thumbnail": "assets/previews/active--counterflow-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "主动运输与胞吞胞吐 · GPT课堂定位版真实画面",
+      "alt": "主动运输与胞吞胞吐 · 课堂定位版真实画面",
       "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。"
     },
     "latest": false,
@@ -2467,14 +2467,14 @@
   },
   {
     "file": "课堂定位_enzyme_v1.1.html",
-    "title": "降低活化能的酶 GPT · 课堂定位版 1.1",
+    "title": "降低活化能的酶 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/enzyme--original-guided-20261203.webp",
       "thumbnail": "assets/previews/enzyme--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "降低活化能的酶 · GPT课堂定位版真实画面",
+      "alt": "降低活化能的酶 · 课堂定位版真实画面",
       "scene": "气泡多，不等于答案完整；先选一组，再说出理由。"
     },
     "latest": true,
@@ -2485,14 +2485,14 @@
   },
   {
     "file": "课堂定位_atp_v1.1.html",
-    "title": "ATP GPT · 课堂定位版 1.1",
+    "title": "ATP 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/atp--original-guided-20261203.webp",
       "thumbnail": "assets/previews/atp--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "ATP · GPT课堂定位版真实画面",
+      "alt": "ATP · 课堂定位版真实画面",
       "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
     },
     "latest": true,
@@ -2503,14 +2503,14 @@
   },
   {
     "file": "lessons/课堂定位_respiration_v2.1.html",
-    "title": "细胞呼吸 GPT · 课堂定位版 2.1",
+    "title": "细胞呼吸 课堂定位版 2.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203.webp",
       "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞呼吸 · GPT课堂定位版真实画面",
+      "alt": "细胞呼吸 · 课堂定位版真实画面",
       "scene": "有氧呼吸 · 从碳流到质子动力"
     },
     "latest": true,
@@ -2521,14 +2521,14 @@
   },
   {
     "file": "课堂定位_photosynthesis_v1.1.html",
-    "title": "光合作用 GPT · 课堂定位版 1.1",
+    "title": "光合作用 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/photosynthesis--original-guided-20261203.webp",
       "thumbnail": "assets/previews/photosynthesis--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "光合作用 · GPT课堂定位版真实画面",
+      "alt": "光合作用 · 课堂定位版真实画面",
       "scene": "把一束光，变成生长的可能。"
     },
     "latest": true,
@@ -2539,14 +2539,14 @@
   },
   {
     "file": "课堂定位_division_v1.1.html",
-    "title": "细胞的增殖 GPT · 课堂定位版 1.1",
+    "title": "细胞的增殖 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/division--original-guided-20261203.webp",
       "thumbnail": "assets/previews/division--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的增殖 · GPT课堂定位版真实画面",
+      "alt": "细胞的增殖 · 课堂定位版真实画面",
       "scene": "分裂放映室"
     },
     "latest": true,
@@ -2557,14 +2557,14 @@
   },
   {
     "file": "课堂定位_differentiation_v1.1.html",
-    "title": "细胞的分化 GPT · 课堂定位版 1.1",
+    "title": "细胞的分化 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/differentiation--original-guided-20261203.webp",
       "thumbnail": "assets/previews/differentiation--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的分化 · GPT课堂定位版真实画面",
+      "alt": "细胞的分化 · 课堂定位版真实画面",
       "scene": "同源。异职。；从相同的起点，走向不同的分工。"
     },
     "latest": true,
@@ -2575,14 +2575,14 @@
   },
   {
     "file": "课堂定位_aging_v1.1.html",
-    "title": "细胞的衰老和死亡 GPT · 课堂定位版 1.1",
+    "title": "细胞的衰老和死亡 课堂定位版 1.1",
     "category": "cell",
     "preview": {
       "image": "assets/previews/aging--original-guided-20261203.webp",
       "thumbnail": "assets/previews/aging--original-guided-20261203-640.webp",
       "width": 1280,
       "height": 800,
-      "alt": "细胞的衰老和死亡 · GPT课堂定位版真实画面",
+      "alt": "细胞的衰老和死亡 · 课堂定位版真实画面",
       "scene": "变老，留下了哪些线索？"
     },
     "latest": true,
