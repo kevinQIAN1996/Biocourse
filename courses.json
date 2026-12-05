@@ -270,6 +270,24 @@
     "suitableFor": "适合项目活动、自主探索或分次使用。"
   },
   {
+    "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.2_课堂轻量版.html",
+    "title": "被动运输 绿洲仿生膜课堂轻量版 1.2",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+    },
+    "latest": true,
+    "route": "courses/passive/oasis-guided-v1-2/",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+    "difference": "内联页面所需样式和手册图标，打开课件时省去两次第三方脚本下载。 保留定位提示和原实验。",
+    "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
+  },
+  {
     "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
     "title": "被动运输 绿洲仿生膜课堂引导版 v1.1",
     "category": "cell",
@@ -281,7 +299,7 @@
       "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
       "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
     },
-    "latest": true,
+    "latest": false,
     "route": "courses/passive/oasis-guided-v1-1/",
     "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
     "difference": "四个实验区加入随进度更新的操作提示，并可直接定位到控件。",

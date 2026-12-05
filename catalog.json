@@ -2343,6 +2343,52 @@
     "summary": "沿着「下一步」完成渗透、紫洋葱、跨膜跑道和曲线实验。",
     "versions": [
       {
+        "id": "oasis-guided-v1-2",
+        "label": "1.2",
+        "edition": "绿洲仿生膜课堂轻量版",
+        "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.2_课堂轻量版.html",
+        "published": "2026-12-05",
+        "dateNote": "本站首次公开日期，不等同于课件创作日期。",
+        "summary": "沿着「下一步」完成渗透、紫洋葱、跨膜跑道和曲线实验。",
+        "features": [
+          "长颈漏斗、U形管与渗透平衡判断",
+          "紫洋葱质壁分离、复原及溶质进入追踪",
+          "通道与载体对比、浓度差—速率曲线和工程证书"
+        ],
+        "approach": "先预测水流和液面，再调节溶液观察细胞；通过总工质询修正直觉，用补充实验与适用条件解释运输。",
+        "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+        "changes": [
+          "内联页面所需样式和手册图标，打开课件时省去两次第三方脚本下载。"
+        ],
+        "sourceFilename": "必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.2_课堂轻量版.html",
+        "sourceModifiedAt": "2026-12-05",
+        "sourceSha256": "ea540f5b6d76170db197927ad54bae009d212c2c36ec9e96e97463b83998a2cb",
+        "contentSha256": "ea540f5b6d76170db197927ad54bae009d212c2c36ec9e96e97463b83998a2cb",
+        "route": "courses/passive/oasis-guided-v1-2/",
+        "platformUpdated": "2026-12-05",
+        "bytes": 149330,
+        "preview": {
+          "image": "assets/previews/passive--oasis-v1.webp",
+          "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
+          "width": 1280,
+          "height": 800,
+          "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+          "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+        },
+        "releaseHistory": [
+          {
+            "date": "2026-12-05",
+            "title": "课堂轻量版上线",
+            "changes": [
+              "内联页面所需样式和手册图标，打开课件时省去两次第三方脚本下载。"
+            ]
+          }
+        ],
+        "difference": "内联页面所需样式和手册图标，打开课件时省去两次第三方脚本下载。 保留定位提示和原实验。",
+        "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。",
+        "comparisonScope": "第4章 · 第1节"
+      },
+      {
         "id": "oasis-guided-v1-1",
         "label": "1.1",
         "edition": "绿洲仿生膜课堂引导版",
@@ -2550,17 +2596,17 @@
       "height": 800,
       "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
       "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。",
-      "versionId": "oasis-guided-v1-1"
+      "versionId": "oasis-guided-v1-2"
     },
     "inquiry": "液面不再上升，为什么浓度未必相等？",
     "activities": [
       "渗透预测",
       "对照质询"
     ],
-    "latestVersionId": "oasis-guided-v1-1",
+    "latestVersionId": "oasis-guided-v1-2",
     "latestPolicy": "默认推荐当前展示的课堂方案，可在版本记录中查看其他方案。",
     "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
-    "preferredVersionId": "oasis-guided-v1-1",
+    "preferredVersionId": "oasis-guided-v1-2",
     "recommendationNote": "优先打开课堂引导版，其他版本可从版本记录打开。"
   },
   {
